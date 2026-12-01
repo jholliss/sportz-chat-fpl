@@ -66,7 +66,7 @@
     "ep_next": "3.2",
     "form": "3.2",
     "id": 8,
-    "now_cost": 59,
+    "now_cost": 58,
     "team": 1,
     "total_points": 58,
     "web_name": "Calafiori"
@@ -696,7 +696,7 @@
     "ep_next": "7.0",
     "form": "7.0",
     "id": 68,
-    "now_cost": 68,
+    "now_cost": 69,
     "team": 3,
     "total_points": 76,
     "web_name": "Tavernier"
@@ -1344,7 +1344,7 @@
     "ep_next": "1.0",
     "form": "1.0",
     "id": 138,
-    "now_cost": 57,
+    "now_cost": 56,
     "team": 5,
     "total_points": 48,
     "web_name": "Kostoulas"
@@ -1461,7 +1461,7 @@
     "ep_next": "3.0",
     "form": "3.0",
     "id": 40,
-    "now_cost": 83,
+    "now_cost": 82,
     "team": 6,
     "total_points": 59,
     "web_name": "Rogers"
@@ -1587,7 +1587,7 @@
     "ep_next": "1.0",
     "form": "1.0",
     "id": 152,
-    "now_cost": 53,
+    "now_cost": 52,
     "team": 6,
     "total_points": 11,
     "web_name": "Palestra"
@@ -3126,7 +3126,7 @@
     "ep_next": "9.0",
     "form": "9.0",
     "id": 295,
-    "now_cost": 55,
+    "now_cost": 56,
     "team": 11,
     "total_points": 63,
     "web_name": "McBurnie"
@@ -3342,7 +3342,7 @@
     "ep_next": "0.0",
     "form": "0.0",
     "id": 302,
-    "now_cost": 40,
+    "now_cost": 39,
     "team": 12,
     "total_points": 0,
     "web_name": "Button"
@@ -3351,7 +3351,7 @@
     "ep_next": "0.0",
     "form": "0.0",
     "id": 303,
-    "now_cost": 39,
+    "now_cost": 38,
     "team": 12,
     "total_points": 0,
     "web_name": "Kipr\u00e9"
@@ -4017,7 +4017,7 @@
     "ep_next": "4.0",
     "form": "4.0",
     "id": 362,
-    "now_cost": 51,
+    "now_cost": 52,
     "team": 14,
     "total_points": 54,
     "web_name": "Jacquet"
@@ -4053,7 +4053,7 @@
     "ep_next": "9.0",
     "form": "9.0",
     "id": 366,
-    "now_cost": 76,
+    "now_cost": 77,
     "team": 14,
     "total_points": 67,
     "web_name": "Wirtz"
@@ -4170,7 +4170,7 @@
     "ep_next": "4.2",
     "form": "4.2",
     "id": 379,
-    "now_cost": 94,
+    "now_cost": 95,
     "team": 14,
     "total_points": 68,
     "web_name": "Isak"
@@ -4935,7 +4935,7 @@
     "ep_next": "5.0",
     "form": "5.0",
     "id": 453,
-    "now_cost": 60,
+    "now_cost": 61,
     "team": 17,
     "total_points": 60,
     "web_name": "Barnes"
