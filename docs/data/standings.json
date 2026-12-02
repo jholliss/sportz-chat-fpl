@@ -1,6 +1,6 @@
 [
   {
-    "event_total": 42,
+    "event_total": 0,
     "manager_id": "4279888",
     "name": "Oliver Dewdney",
     "rank": 1,
@@ -8,7 +8,7 @@
     "total": 775
   },
   {
-    "event_total": 54,
+    "event_total": 0,
     "manager_id": "1212049",
     "name": "James Holliss",
     "rank": 2,
@@ -16,7 +16,7 @@
     "total": 765
   },
   {
-    "event_total": 57,
+    "event_total": 0,
     "manager_id": "4177980",
     "name": "James Petrie",
     "rank": 3,
@@ -24,7 +24,7 @@
     "total": 755
   },
   {
-    "event_total": 64,
+    "event_total": 0,
     "manager_id": "1004578",
     "name": "Adam Beveridge",
     "rank": 4,
@@ -32,15 +32,15 @@
     "total": 737
   },
   {
-    "event_total": 45,
+    "event_total": 1,
     "manager_id": "817501",
     "name": "Andrew David",
     "rank": 5,
     "team_name": "Kloppafeel",
-    "total": 718
+    "total": 719
   },
   {
-    "event_total": 46,
+    "event_total": 0,
     "manager_id": "822375",
     "name": "Robbie Paton",
     "rank": 6,
@@ -48,7 +48,7 @@
     "total": 711
   },
   {
-    "event_total": 47,
+    "event_total": 0,
     "manager_id": "8011609",
     "name": "Tom Phillips",
     "rank": 7,
@@ -56,7 +56,7 @@
     "total": 710
   },
   {
-    "event_total": 57,
+    "event_total": 0,
     "manager_id": "6975918",
     "name": "James Cassidy",
     "rank": 8,
@@ -64,11 +64,11 @@
     "total": 709
   },
   {
-    "event_total": 46,
+    "event_total": 2,
     "manager_id": "3457548",
     "name": "David Lewis",
     "rank": 9,
     "team_name": "All Hail Keylord",
-    "total": 596
+    "total": 598
   }
 ]

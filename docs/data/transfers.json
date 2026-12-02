@@ -355,6 +355,17 @@
   ],
   "1212049": [
     {
+      "gw": 13,
+      "net_points": null,
+      "player_in": 496,
+      "player_in_name": "Kinsky",
+      "player_out": 58,
+      "player_out_name": "Forster",
+      "points_in": null,
+      "points_out": null,
+      "time": "2026-12-01T16:56:29.861933Z"
+    },
+    {
       "gw": 12,
       "net_points": 0,
       "player_in": 109,
@@ -599,6 +610,28 @@
   ],
   "3457548": [
     {
+      "gw": 13,
+      "net_points": null,
+      "player_in": 356,
+      "player_in_name": "Virgil",
+      "player_out": 229,
+      "player_out_name": "Tarkowski",
+      "points_in": null,
+      "points_out": null,
+      "time": "2026-12-01T16:39:26.837050Z"
+    },
+    {
+      "gw": 13,
+      "net_points": null,
+      "player_in": 366,
+      "player_in_name": "Wirtz",
+      "player_out": 399,
+      "player_out_name": "Cherki",
+      "points_in": null,
+      "points_out": null,
+      "time": "2026-12-01T16:39:26.833449Z"
+    },
+    {
       "gw": 11,
       "net_points": 0,
       "player_in": 399,
@@ -820,6 +853,17 @@
     }
   ],
   "4177980": [
+    {
+      "gw": 13,
+      "net_points": null,
+      "player_in": 366,
+      "player_in_name": "Wirtz",
+      "player_out": 154,
+      "player_out_name": "Palmer",
+      "points_in": null,
+      "points_out": null,
+      "time": "2026-12-01T18:21:59.599338Z"
+    },
     {
       "gw": 12,
       "net_points": 7,
@@ -1264,6 +1308,28 @@
     }
   ],
   "6975918": [
+    {
+      "gw": 13,
+      "net_points": null,
+      "player_in": 379,
+      "player_in_name": "Isak",
+      "player_out": 346,
+      "player_out_name": "Calvert-Lewin",
+      "points_in": null,
+      "points_out": null,
+      "time": "2026-11-30T22:05:21.377608Z"
+    },
+    {
+      "gw": 13,
+      "net_points": null,
+      "player_in": 366,
+      "player_in_name": "Wirtz",
+      "player_out": 427,
+      "player_out_name": "Mbeumo",
+      "points_in": null,
+      "points_out": null,
+      "time": "2026-11-29T21:06:16.464120Z"
+    },
     {
       "gw": 11,
       "net_points": 6,
@@ -1776,6 +1842,17 @@
     }
   ],
   "822375": [
+    {
+      "gw": 13,
+      "net_points": null,
+      "player_in": 453,
+      "player_in_name": "Barnes",
+      "player_out": 40,
+      "player_out_name": "Rogers",
+      "points_in": null,
+      "points_out": null,
+      "time": "2026-12-01T16:24:39.126257Z"
+    },
     {
       "gw": 12,
       "net_points": -11,
