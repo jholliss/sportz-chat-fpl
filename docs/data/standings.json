@@ -1,43 +1,43 @@
 [
   {
-    "event_total": 35,
+    "event_total": 38,
     "manager_id": "4279888",
     "name": "Oliver Dewdney",
     "rank": 1,
     "team_name": "Yoro Wizard Harry",
-    "total": 810
+    "total": 813
   },
   {
-    "event_total": 46,
+    "event_total": 49,
     "manager_id": "4177980",
     "name": "James Petrie",
     "rank": 2,
     "team_name": "Restart The Rutter",
-    "total": 801
+    "total": 804
   },
   {
-    "event_total": 35,
+    "event_total": 38,
     "manager_id": "1212049",
     "name": "James Holliss",
     "rank": 3,
     "team_name": "Hamann Overboard",
-    "total": 800
+    "total": 803
   },
   {
-    "event_total": 49,
+    "event_total": 53,
     "manager_id": "1004578",
     "name": "Adam Beveridge",
     "rank": 4,
     "team_name": "Ballack Sabbath",
-    "total": 786
+    "total": 790
   },
   {
-    "event_total": 62,
+    "event_total": 65,
     "manager_id": "822375",
     "name": "Robbie Paton",
     "rank": 5,
     "team_name": "Careless Wissa",
-    "total": 773
+    "total": 776
   },
   {
     "event_total": 41,
@@ -56,12 +56,12 @@
     "total": 748
   },
   {
-    "event_total": 33,
+    "event_total": 36,
     "manager_id": "6975918",
     "name": "James Cassidy",
     "rank": 8,
     "team_name": "Jacquet Potato",
-    "total": 742
+    "total": 745
   },
   {
     "event_total": 45,
