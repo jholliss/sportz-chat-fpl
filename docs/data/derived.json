@@ -288,16 +288,16 @@
       {
         "gw": 14,
         "hits": -4,
-        "manager_id": "1004578",
-        "name": "Adam Beveridge",
+        "manager_id": "1212049",
+        "name": "James Holliss",
         "points": 0,
         "vs_average": 0
       },
       {
         "gw": 14,
         "hits": -4,
-        "manager_id": "1212049",
-        "name": "James Holliss",
+        "manager_id": "1004578",
+        "name": "Adam Beveridge",
         "points": 0,
         "vs_average": 0
       },
@@ -312,16 +312,16 @@
       {
         "gw": 14,
         "hits": 0,
-        "manager_id": "817501",
-        "name": "Andrew David",
+        "manager_id": "6975918",
+        "name": "James Cassidy",
         "points": 0,
         "vs_average": 0
       },
       {
         "gw": 14,
         "hits": 0,
-        "manager_id": "6975918",
-        "name": "James Cassidy",
+        "manager_id": "817501",
+        "name": "Andrew David",
         "points": 0,
         "vs_average": 0
       },
@@ -1224,8 +1224,8 @@
         "value": 0
       },
       {
-        "manager_id": "817501",
-        "name": "Andrew David",
+        "manager_id": "6975918",
+        "name": "James Cassidy",
         "value": 0
       }
     ],
@@ -3452,15 +3452,15 @@
       },
       {
         "hit_points": 0,
-        "manager_id": "817501",
-        "name": "Andrew David",
-        "transfer_count": 20
-      },
-      {
-        "hit_points": 0,
         "manager_id": "6975918",
         "name": "James Cassidy",
         "transfer_count": 13
+      },
+      {
+        "hit_points": 0,
+        "manager_id": "817501",
+        "name": "Andrew David",
+        "transfer_count": 20
       },
       {
         "hit_points": 0,
@@ -4145,20 +4145,20 @@
         "worst_vs_average": -12
       },
       {
-        "best_vs_average": 24,
-        "manager_id": "1004578",
-        "name": "Adam Beveridge",
-        "weeks_beat_average": 13,
-        "weeks_lost_to_average": 0,
-        "worst_vs_average": 0
-      },
-      {
         "best_vs_average": 36,
         "manager_id": "1212049",
         "name": "James Holliss",
         "weeks_beat_average": 11,
         "weeks_lost_to_average": 2,
         "worst_vs_average": -10
+      },
+      {
+        "best_vs_average": 24,
+        "manager_id": "1004578",
+        "name": "Adam Beveridge",
+        "weeks_beat_average": 13,
+        "weeks_lost_to_average": 0,
+        "worst_vs_average": 0
       },
       {
         "best_vs_average": 27,
@@ -4169,20 +4169,20 @@
         "worst_vs_average": -12
       },
       {
-        "best_vs_average": 22,
-        "manager_id": "817501",
-        "name": "Andrew David",
-        "weeks_beat_average": 9,
-        "weeks_lost_to_average": 4,
-        "worst_vs_average": -7
-      },
-      {
         "best_vs_average": 28,
         "manager_id": "6975918",
         "name": "James Cassidy",
         "weeks_beat_average": 7,
         "weeks_lost_to_average": 6,
         "worst_vs_average": -13
+      },
+      {
+        "best_vs_average": 22,
+        "manager_id": "817501",
+        "name": "Andrew David",
+        "weeks_beat_average": 9,
+        "weeks_lost_to_average": 4,
+        "worst_vs_average": -7
       },
       {
         "best_vs_average": 20,
@@ -4216,16 +4216,16 @@
       "weeks_on_podium": 8
     },
     {
-      "manager_id": "1004578",
-      "name": "Adam Beveridge",
-      "weeks_at_top": 0,
-      "weeks_on_podium": 4
-    },
-    {
       "manager_id": "1212049",
       "name": "James Holliss",
       "weeks_at_top": 4,
       "weeks_on_podium": 12
+    },
+    {
+      "manager_id": "1004578",
+      "name": "Adam Beveridge",
+      "weeks_at_top": 0,
+      "weeks_on_podium": 4
     },
     {
       "manager_id": "822375",
@@ -4234,16 +4234,16 @@
       "weeks_on_podium": 0
     },
     {
-      "manager_id": "817501",
-      "name": "Andrew David",
-      "weeks_at_top": 0,
-      "weeks_on_podium": 3
-    },
-    {
       "manager_id": "6975918",
       "name": "James Cassidy",
       "weeks_at_top": 0,
       "weeks_on_podium": 0
+    },
+    {
+      "manager_id": "817501",
+      "name": "Andrew David",
+      "weeks_at_top": 0,
+      "weeks_on_podium": 3
     },
     {
       "manager_id": "8011609",
