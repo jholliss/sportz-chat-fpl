@@ -146,10 +146,10 @@
     {
       "bank": 17,
       "gw": 14,
-      "overall_rank": 813699,
-      "points": 0,
-      "points_on_bench": 0,
-      "total_points": 790,
+      "overall_rank": 665205,
+      "points": 52,
+      "points_on_bench": 17,
+      "total_points": 838,
       "transfer_cost": 4,
       "transfers": 3,
       "value": 1009
@@ -302,10 +302,10 @@
     {
       "bank": 24,
       "gw": 14,
-      "overall_rank": 402806,
-      "points": 0,
-      "points_on_bench": 0,
-      "total_points": 811,
+      "overall_rank": 537330,
+      "points": 38,
+      "points_on_bench": 3,
+      "total_points": 845,
       "transfer_cost": 4,
       "transfers": 2,
       "value": 1043
@@ -458,10 +458,10 @@
     {
       "bank": 3,
       "gw": 14,
-      "overall_rank": 6742535,
-      "points": 0,
-      "points_on_bench": 0,
-      "total_points": 646,
+      "overall_rank": 6881925,
+      "points": 31,
+      "points_on_bench": 9,
+      "total_points": 677,
       "transfer_cost": 0,
       "transfers": 0,
       "value": 1011
@@ -614,10 +614,10 @@
     {
       "bank": 42,
       "gw": 14,
-      "overall_rank": 524019,
-      "points": 0,
-      "points_on_bench": 0,
-      "total_points": 804,
+      "overall_rank": 340058,
+      "points": 55,
+      "points_on_bench": 1,
+      "total_points": 859,
       "transfer_cost": 0,
       "transfers": 1,
       "value": 1028
@@ -770,10 +770,10 @@
     {
       "bank": 54,
       "gw": 14,
-      "overall_rank": 246819,
-      "points": 0,
-      "points_on_bench": 0,
-      "total_points": 823,
+      "overall_rank": 265799,
+      "points": 42,
+      "points_on_bench": 9,
+      "total_points": 865,
       "transfer_cost": 0,
       "transfers": 0,
       "value": 1055
@@ -926,10 +926,10 @@
     {
       "bank": 5,
       "gw": 14,
-      "overall_rank": 2067818,
-      "points": 0,
-      "points_on_bench": 0,
-      "total_points": 750,
+      "overall_rank": 1619419,
+      "points": 51,
+      "points_on_bench": 2,
+      "total_points": 801,
       "transfer_cost": 0,
       "transfers": 2,
       "value": 1016
@@ -1082,10 +1082,10 @@
     {
       "bank": 7,
       "gw": 14,
-      "overall_rank": 2052534,
-      "points": 0,
+      "overall_rank": 1837569,
+      "points": 44,
       "points_on_bench": 0,
-      "total_points": 750,
+      "total_points": 794,
       "transfer_cost": 0,
       "transfers": 0,
       "value": 1019
@@ -1238,10 +1238,10 @@
     {
       "bank": 26,
       "gw": 14,
-      "overall_rank": 1546743,
-      "points": 0,
-      "points_on_bench": 0,
-      "total_points": 764,
+      "overall_rank": 1810490,
+      "points": 31,
+      "points_on_bench": 13,
+      "total_points": 795,
       "transfer_cost": 0,
       "transfers": 1,
       "value": 1041
@@ -1394,10 +1394,10 @@
     {
       "bank": 111,
       "gw": 14,
-      "overall_rank": 1038915,
-      "points": 0,
-      "points_on_bench": 0,
-      "total_points": 781,
+      "overall_rank": 1338272,
+      "points": 29,
+      "points_on_bench": 3,
+      "total_points": 810,
       "transfer_cost": 0,
       "transfers": 1,
       "value": 1034
