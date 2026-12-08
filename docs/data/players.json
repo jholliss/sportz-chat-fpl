@@ -84,7 +84,7 @@
     "ep_next": "2.0",
     "form": "2.0",
     "id": 10,
-    "now_cost": 53,
+    "now_cost": 52,
     "team": 1,
     "total_points": 50,
     "web_name": "White"
@@ -381,7 +381,7 @@
     "ep_next": "0.8",
     "form": "0.8",
     "id": 46,
-    "now_cost": 49,
+    "now_cost": 48,
     "team": 2,
     "total_points": 18,
     "web_name": "Barkley"
@@ -1227,7 +1227,7 @@
     "ep_next": "1.2",
     "form": "1.2",
     "id": 123,
-    "now_cost": 59,
+    "now_cost": 58,
     "team": 5,
     "total_points": 30,
     "web_name": "Hinshelwood"
@@ -1902,7 +1902,7 @@
     "ep_next": "0.0",
     "form": "0.0",
     "id": 182,
-    "now_cost": 39,
+    "now_cost": 38,
     "team": 7,
     "total_points": 4,
     "web_name": "Amenda"
@@ -1956,7 +1956,7 @@
     "ep_next": "2.5",
     "form": "2.5",
     "id": 188,
-    "now_cost": 53,
+    "now_cost": 52,
     "team": 7,
     "total_points": 22,
     "web_name": "Torp"
@@ -2703,7 +2703,7 @@
     "ep_next": "2.5",
     "form": "2.5",
     "id": 254,
-    "now_cost": 44,
+    "now_cost": 43,
     "team": 10,
     "total_points": 42,
     "web_name": "Robinson"
@@ -2847,7 +2847,7 @@
     "ep_next": "0.8",
     "form": "0.8",
     "id": 569,
-    "now_cost": 57,
+    "now_cost": 56,
     "team": 10,
     "total_points": 27,
     "web_name": "Gonzalo"
@@ -5295,7 +5295,7 @@
     "ep_next": "6.5",
     "form": "6.5",
     "id": 480,
-    "now_cost": 79,
+    "now_cost": 80,
     "team": 18,
     "total_points": 65,
     "web_name": "Gibbs-White"
