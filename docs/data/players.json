@@ -66,7 +66,7 @@
     "ep_next": "0.8",
     "form": "0.8",
     "id": 8,
-    "now_cost": 57,
+    "now_cost": 56,
     "team": 1,
     "total_points": 60,
     "web_name": "Calafiori"
@@ -2136,7 +2136,7 @@
     "ep_next": "0.0",
     "form": "0.0",
     "id": 199,
-    "now_cost": 45,
+    "now_cost": 44,
     "team": 8,
     "total_points": 13,
     "web_name": "Benitez"
@@ -2496,7 +2496,7 @@
     "ep_next": "1.2",
     "form": "1.2",
     "id": 231,
-    "now_cost": 47,
+    "now_cost": 46,
     "team": 9,
     "total_points": 8,
     "web_name": "Keane"
@@ -2577,7 +2577,7 @@
     "ep_next": "0.5",
     "form": "0.5",
     "id": 243,
-    "now_cost": 48,
+    "now_cost": 47,
     "team": 9,
     "total_points": 6,
     "web_name": "Alcaraz"
@@ -3969,7 +3969,7 @@
     "web_name": "Davies"
   },
   {
-    "ep_next": "3.2",
+    "ep_next": "2.4",
     "form": "3.2",
     "id": 356,
     "now_cost": 65,
