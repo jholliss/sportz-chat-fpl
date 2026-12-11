@@ -2799,7 +2799,7 @@
     "web_name": "Cairney"
   },
   {
-    "ep_next": "2.1",
+    "ep_next": "0.0",
     "form": "2.8",
     "id": 268,
     "now_cost": 52,
@@ -2808,7 +2808,7 @@
     "web_name": "King"
   },
   {
-    "ep_next": "0.9",
+    "ep_next": "0.0",
     "form": "1.2",
     "id": 269,
     "now_cost": 43,
@@ -2889,7 +2889,7 @@
     "web_name": "Zepa"
   },
   {
-    "ep_next": "1.7",
+    "ep_next": "0.0",
     "form": "2.2",
     "id": 635,
     "now_cost": 50,
@@ -3402,7 +3402,7 @@
     "web_name": "Johnson"
   },
   {
-    "ep_next": "0.1",
+    "ep_next": "0.0",
     "form": "0.2",
     "id": 308,
     "now_cost": 39,
@@ -3717,7 +3717,7 @@
     "web_name": "Muharemovi\u0107"
   },
   {
-    "ep_next": "1.0",
+    "ep_next": "0.8",
     "form": "1.0",
     "id": 335,
     "now_cost": 59,
@@ -3726,7 +3726,7 @@
     "web_name": "Stach"
   },
   {
-    "ep_next": "3.9",
+    "ep_next": "0.0",
     "form": "5.2",
     "id": 336,
     "now_cost": 58,
@@ -3735,7 +3735,7 @@
     "web_name": "Okafor"
   },
   {
-    "ep_next": "2.5",
+    "ep_next": "0.0",
     "form": "2.5",
     "id": 337,
     "now_cost": 51,
@@ -3780,7 +3780,7 @@
     "web_name": "Harrison"
   },
   {
-    "ep_next": "0.0",
+    "ep_next": "0.1",
     "form": "0.2",
     "id": 343,
     "now_cost": 49,
@@ -3816,7 +3816,7 @@
     "web_name": "Calvert-Lewin"
   },
   {
-    "ep_next": "1.5",
+    "ep_next": "1.1",
     "form": "1.5",
     "id": 347,
     "now_cost": 52,
@@ -3969,7 +3969,7 @@
     "web_name": "Davies"
   },
   {
-    "ep_next": "2.4",
+    "ep_next": "1.6",
     "form": "3.2",
     "id": 356,
     "now_cost": 65,
@@ -4644,7 +4644,7 @@
     "web_name": "Maguire"
   },
   {
-    "ep_next": "0.2",
+    "ep_next": "0.1",
     "form": "0.2",
     "id": 419,
     "now_cost": 48,
@@ -5382,7 +5382,7 @@
     "web_name": "Wood"
   },
   {
-    "ep_next": "2.8",
+    "ep_next": "2.1",
     "form": "2.8",
     "id": 491,
     "now_cost": 56,
@@ -5877,7 +5877,7 @@
     "web_name": "Alderete"
   },
   {
-    "ep_next": "4.5",
+    "ep_next": "3.4",
     "form": "4.5",
     "id": 536,
     "now_cost": 44,
