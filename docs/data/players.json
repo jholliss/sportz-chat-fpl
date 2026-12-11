@@ -1524,7 +1524,7 @@
     "ep_next": "1.0",
     "form": "1.0",
     "id": 144,
-    "now_cost": 48,
+    "now_cost": 47,
     "team": 6,
     "total_points": 11,
     "web_name": "Gusto"
@@ -2145,7 +2145,7 @@
     "ep_next": "2.2",
     "form": "2.2",
     "id": 202,
-    "now_cost": 49,
+    "now_cost": 48,
     "team": 8,
     "total_points": 36,
     "web_name": "Richards"
@@ -2403,7 +2403,7 @@
     "web_name": "Ahanor"
   },
   {
-    "ep_next": "1.0",
+    "ep_next": "0.8",
     "form": "1.0",
     "id": 643,
     "now_cost": 43,
@@ -3222,7 +3222,7 @@
     "web_name": "Hjert\u00f8-Dahl"
   },
   {
-    "ep_next": "0.5",
+    "ep_next": "0.0",
     "form": "2.0",
     "id": 576,
     "now_cost": 49,
@@ -4932,7 +4932,7 @@
     "web_name": "Hall"
   },
   {
-    "ep_next": "1.9",
+    "ep_next": "0.0",
     "form": "2.5",
     "id": 450,
     "now_cost": 48,
@@ -5958,7 +5958,7 @@
     "web_name": "Xhaka"
   },
   {
-    "ep_next": "3.2",
+    "ep_next": "2.4",
     "form": "3.2",
     "id": 545,
     "now_cost": 48,
