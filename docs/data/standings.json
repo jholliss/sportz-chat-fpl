@@ -1,74 +1,74 @@
 [
   {
-    "event_total": 48,
-    "manager_id": "4279888",
-    "name": "Oliver Dewdney",
-    "rank": 1,
-    "team_name": "Yoro Wizard Harry",
-    "total": 871
-  },
-  {
-    "event_total": 62,
+    "event_total": 20,
     "manager_id": "4177980",
     "name": "James Petrie",
-    "rank": 2,
+    "rank": 1,
     "team_name": "Restart The Rutter",
-    "total": 866
+    "total": 886
   },
   {
-    "event_total": 42,
+    "event_total": 17,
+    "manager_id": "4279888",
+    "name": "Oliver Dewdney",
+    "rank": 2,
+    "team_name": "Yoro Wizard Harry",
+    "total": 884
+  },
+  {
+    "event_total": 20,
     "manager_id": "1212049",
     "name": "James Holliss",
     "rank": 3,
     "team_name": "Hamann Overboard",
-    "total": 849
+    "total": 869
   },
   {
-    "event_total": 57,
+    "event_total": 24,
     "manager_id": "1004578",
     "name": "Adam Beveridge",
     "rank": 4,
     "team_name": "Ballack Sabbath",
-    "total": 843
+    "total": 867
   },
   {
-    "event_total": 31,
+    "event_total": 15,
     "manager_id": "822375",
     "name": "Robbie Paton",
     "rank": 5,
     "team_name": "Careless Wissa",
-    "total": 812
+    "total": 827
   },
   {
-    "event_total": 53,
+    "event_total": 22,
     "manager_id": "6975918",
     "name": "James Cassidy",
     "rank": 6,
     "team_name": "Jacquet Potato",
-    "total": 803
+    "total": 825
   },
   {
-    "event_total": 36,
-    "manager_id": "817501",
-    "name": "Andrew David",
-    "rank": 7,
-    "team_name": "Kloppafeel",
-    "total": 800
-  },
-  {
-    "event_total": 47,
+    "event_total": 22,
     "manager_id": "8011609",
     "name": "Tom Phillips",
-    "rank": 8,
+    "rank": 7,
     "team_name": "ThunderStruijk",
-    "total": 797
+    "total": 819
   },
   {
-    "event_total": 36,
+    "event_total": 17,
+    "manager_id": "817501",
+    "name": "Andrew David",
+    "rank": 8,
+    "team_name": "Kloppafeel",
+    "total": 817
+  },
+  {
+    "event_total": 29,
     "manager_id": "3457548",
     "name": "David Lewis",
     "rank": 9,
     "team_name": "All Hail Keylord",
-    "total": 682
+    "total": 711
   }
 ]

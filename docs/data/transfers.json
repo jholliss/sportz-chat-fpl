@@ -388,6 +388,17 @@
   ],
   "1212049": [
     {
+      "gw": 15,
+      "net_points": null,
+      "player_in": 106,
+      "player_in_name": "Thiago",
+      "player_out": 79,
+      "player_out_name": "Evanilson",
+      "points_in": null,
+      "points_out": null,
+      "time": "2026-12-12T10:13:20.834714Z"
+    },
+    {
       "gw": 14,
       "net_points": 0,
       "player_in": 60,
@@ -664,6 +675,17 @@
     }
   ],
   "3457548": [
+    {
+      "gw": 15,
+      "net_points": null,
+      "player_in": 346,
+      "player_in_name": "Calvert-Lewin",
+      "player_out": 166,
+      "player_out_name": "N.Jackson",
+      "points_in": null,
+      "points_out": null,
+      "time": "2026-12-05T17:08:47.347233Z"
+    },
     {
       "gw": 13,
       "net_points": 2,
@@ -1175,6 +1197,39 @@
   ],
   "4279888": [
     {
+      "gw": 15,
+      "net_points": null,
+      "player_in": 52,
+      "player_in_name": "Alysson",
+      "player_out": 336,
+      "player_out_name": "Okafor",
+      "points_in": null,
+      "points_out": null,
+      "time": "2026-12-05T19:26:29.262541Z"
+    },
+    {
+      "gw": 15,
+      "net_points": null,
+      "player_in": 453,
+      "player_in_name": "Barnes",
+      "player_out": 40,
+      "player_out_name": "Rogers",
+      "points_in": null,
+      "points_out": null,
+      "time": "2026-12-05T19:26:29.262334Z"
+    },
+    {
+      "gw": 15,
+      "net_points": null,
+      "player_in": 346,
+      "player_in_name": "Calvert-Lewin",
+      "player_out": 166,
+      "player_out_name": "N.Jackson",
+      "points_in": null,
+      "points_out": null,
+      "time": "2026-12-05T19:26:29.258648Z"
+    },
+    {
       "gw": 14,
       "net_points": -1,
       "player_in": 597,
@@ -1484,6 +1539,17 @@
     }
   ],
   "6975918": [
+    {
+      "gw": 15,
+      "net_points": null,
+      "player_in": 453,
+      "player_in_name": "Barnes",
+      "player_out": 399,
+      "player_out_name": "Cherki",
+      "points_in": null,
+      "points_out": null,
+      "time": "2026-12-12T11:35:29.243995Z"
+    },
     {
       "gw": 14,
       "net_points": 12,
@@ -1830,6 +1896,28 @@
   ],
   "817501": [
     {
+      "gw": 15,
+      "net_points": null,
+      "player_in": 4,
+      "player_in_name": "Gabriel",
+      "player_out": 8,
+      "player_out_name": "Calafiori",
+      "points_in": null,
+      "points_out": null,
+      "time": "2026-12-11T17:25:26.013499Z"
+    },
+    {
+      "gw": 15,
+      "net_points": null,
+      "player_in": 572,
+      "player_in_name": "Tzolakis",
+      "player_out": 1,
+      "player_out_name": "Raya",
+      "points_in": null,
+      "points_out": null,
+      "time": "2026-12-11T17:25:26.009297Z"
+    },
+    {
       "gw": 14,
       "net_points": -1,
       "player_in": 453,
@@ -2051,6 +2139,17 @@
     }
   ],
   "822375": [
+    {
+      "gw": 15,
+      "net_points": null,
+      "player_in": 428,
+      "player_in_name": "Cunha",
+      "player_out": 68,
+      "player_out_name": "Tavernier",
+      "points_in": null,
+      "points_out": null,
+      "time": "2026-12-11T18:01:22.207547Z"
+    },
     {
       "gw": 14,
       "net_points": 1,
