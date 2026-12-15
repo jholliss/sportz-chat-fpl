@@ -17,27 +17,27 @@
       "points_on_bench": 136,
       "rank_change": 0,
       "real_rank": 2,
-      "total_plus_bench": 1062,
-      "total_points": 926
+      "total_plus_bench": 1061,
+      "total_points": 925
     },
     {
       "adjusted_rank": 3,
       "manager_id": "1004578",
       "name": "Adam Beveridge",
-      "points_on_bench": 140,
+      "points_on_bench": 148,
       "rank_change": 1,
       "real_rank": 4,
-      "total_plus_bench": 1045,
-      "total_points": 905
+      "total_plus_bench": 1054,
+      "total_points": 906
     },
     {
       "adjusted_rank": 4,
       "manager_id": "822375",
       "name": "Robbie Paton",
-      "points_on_bench": 186,
+      "points_on_bench": 185,
       "rank_change": 3,
       "real_rank": 7,
-      "total_plus_bench": 1038,
+      "total_plus_bench": 1037,
       "total_points": 852
     },
     {
@@ -54,10 +54,10 @@
       "adjusted_rank": 6,
       "manager_id": "817501",
       "name": "Andrew David",
-      "points_on_bench": 152,
+      "points_on_bench": 165,
       "rank_change": 0,
       "real_rank": 6,
-      "total_plus_bench": 1007,
+      "total_plus_bench": 1020,
       "total_points": 855
     },
     {
@@ -77,8 +77,8 @@
       "points_on_bench": 105,
       "rank_change": -3,
       "real_rank": 5,
-      "total_plus_bench": 972,
-      "total_points": 867
+      "total_plus_bench": 973,
+      "total_points": 868
     },
     {
       "adjusted_rank": 9,
@@ -147,7 +147,12 @@
     {
       "manager_id": "822375",
       "name": "Robbie Paton",
-      "points_on_bench": 186
+      "points_on_bench": 185
+    },
+    {
+      "manager_id": "817501",
+      "name": "Andrew David",
+      "points_on_bench": 165
     },
     {
       "manager_id": "6975918",
@@ -155,14 +160,9 @@
       "points_on_bench": 160
     },
     {
-      "manager_id": "817501",
-      "name": "Andrew David",
-      "points_on_bench": 152
-    },
-    {
       "manager_id": "1004578",
       "name": "Adam Beveridge",
-      "points_on_bench": 140
+      "points_on_bench": 148
     },
     {
       "manager_id": "4177980",
@@ -1142,15 +1142,15 @@
   },
   "consistency": [
     {
-      "consistency_stdev": 12.73,
+      "consistency_stdev": 12.8,
       "manager_id": "8011609",
-      "mean_points": 57.8,
+      "mean_points": 57.87,
       "name": "Tom Phillips"
     },
     {
       "consistency_stdev": 13.58,
       "manager_id": "1004578",
-      "mean_points": 61.4,
+      "mean_points": 61.47,
       "name": "Adam Beveridge"
     },
     {
@@ -1184,9 +1184,9 @@
       "name": "David Lewis"
     },
     {
-      "consistency_stdev": 19.74,
+      "consistency_stdev": 19.75,
       "manager_id": "4177980",
-      "mean_points": 62.27,
+      "mean_points": 62.2,
       "name": "James Petrie"
     },
     {
@@ -1201,12 +1201,12 @@
       {
         "manager_id": "1004578",
         "name": "Adam Beveridge",
-        "value": 277
+        "value": 278
       },
       {
         "manager_id": "4177980",
         "name": "James Petrie",
-        "value": 263
+        "value": 262
       },
       {
         "manager_id": "4279888",
@@ -1235,12 +1235,12 @@
       {
         "manager_id": "817501",
         "name": "Andrew David",
-        "value": 77
+        "value": 90
       },
       {
         "manager_id": "1004578",
         "name": "Adam Beveridge",
-        "value": 64
+        "value": 72
       },
       {
         "manager_id": "4279888",
@@ -2231,7 +2231,7 @@
       },
       {
         "gw": 15,
-        "overall_rank": 698798
+        "overall_rank": 696847
       }
     ],
     "1212049": [
@@ -2293,7 +2293,7 @@
       },
       {
         "gw": 15,
-        "overall_rank": 639706
+        "overall_rank": 655685
       }
     ],
     "3457548": [
@@ -2355,7 +2355,7 @@
       },
       {
         "gw": 15,
-        "overall_rank": 6942862
+        "overall_rank": 7011052
       }
     ],
     "4177980": [
@@ -2417,7 +2417,7 @@
       },
       {
         "gw": 15,
-        "overall_rank": 364712
+        "overall_rank": 386284
       }
     ],
     "4279888": [
@@ -2479,7 +2479,7 @@
       },
       {
         "gw": 15,
-        "overall_rank": 234630
+        "overall_rank": 239907
       }
     ],
     "6975918": [
@@ -2541,7 +2541,7 @@
       },
       {
         "gw": 15,
-        "overall_rank": 2523334
+        "overall_rank": 2587604
       }
     ],
     "8011609": [
@@ -2603,7 +2603,7 @@
       },
       {
         "gw": 15,
-        "overall_rank": 1668058
+        "overall_rank": 1679101
       }
     ],
     "817501": [
@@ -2665,7 +2665,7 @@
       },
       {
         "gw": 15,
-        "overall_rank": 2099420
+        "overall_rank": 2154607
       }
     ],
     "822375": [
@@ -2727,7 +2727,7 @@
       },
       {
         "gw": 15,
-        "overall_rank": 2216195
+        "overall_rank": 2273942
       }
     ]
   },
@@ -2791,7 +2791,7 @@
       },
       {
         "gw": 15,
-        "points_on_bench": 19
+        "points_on_bench": 27
       }
     ],
     "1212049": [
@@ -3225,7 +3225,7 @@
       },
       {
         "gw": 15,
-        "points_on_bench": 14
+        "points_on_bench": 27
       }
     ],
     "822375": [
@@ -3287,7 +3287,7 @@
       },
       {
         "gw": 15,
-        "points_on_bench": 19
+        "points_on_bench": 18
       }
     ]
   },
@@ -3814,7 +3814,7 @@
         },
         {
           "gw": 15,
-          "vs_average": 12
+          "vs_average": 11
         }
       ],
       "1212049": [
@@ -3876,7 +3876,7 @@
         },
         {
           "gw": 15,
-          "vs_average": 9
+          "vs_average": 7
         }
       ],
       "3457548": [
@@ -3938,7 +3938,7 @@
         },
         {
           "gw": 15,
-          "vs_average": 4
+          "vs_average": 2
         }
       ],
       "4177980": [
@@ -4000,7 +4000,7 @@
         },
         {
           "gw": 15,
-          "vs_average": 10
+          "vs_average": 7
         }
       ],
       "4279888": [
@@ -4062,7 +4062,7 @@
         },
         {
           "gw": 15,
-          "vs_average": 21
+          "vs_average": 19
         }
       ],
       "6975918": [
@@ -4124,7 +4124,7 @@
         },
         {
           "gw": 15,
-          "vs_average": -9
+          "vs_average": -11
         }
       ],
       "8011609": [
@@ -4186,7 +4186,7 @@
         },
         {
           "gw": 15,
-          "vs_average": 20
+          "vs_average": 19
         }
       ],
       "817501": [
@@ -4248,7 +4248,7 @@
         },
         {
           "gw": 15,
-          "vs_average": 5
+          "vs_average": 3
         }
       ],
       "822375": [
@@ -4310,7 +4310,7 @@
         },
         {
           "gw": 15,
-          "vs_average": -10
+          "vs_average": -12
         }
       ]
     },
