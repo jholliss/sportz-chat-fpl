@@ -129,7 +129,7 @@
     "ep_next": "5.0",
     "form": "5.0",
     "id": 15,
-    "now_cost": 66,
+    "now_cost": 67,
     "team": 1,
     "total_points": 75,
     "web_name": "\u00d8degaard"
@@ -2640,7 +2640,7 @@
     "ep_next": "0.4",
     "form": "0.4",
     "id": 649,
-    "now_cost": 44,
+    "now_cost": 43,
     "team": 9,
     "total_points": 28,
     "web_name": "Maitland-Niles"
@@ -3477,7 +3477,7 @@
     "ep_next": "1.6",
     "form": "1.6",
     "id": 315,
-    "now_cost": 54,
+    "now_cost": 53,
     "team": 12,
     "total_points": 25,
     "web_name": "Fatawu"
@@ -3504,7 +3504,7 @@
     "ep_next": "0.4",
     "form": "0.4",
     "id": 318,
-    "now_cost": 54,
+    "now_cost": 53,
     "team": 12,
     "total_points": 11,
     "web_name": "Philogene"
