@@ -1629,7 +1629,7 @@
     "web_name": "Gittens"
   },
   {
-    "ep_next": "3.8",
+    "ep_next": "5.0",
     "form": "5.0",
     "id": 159,
     "now_cost": 53,
@@ -1692,7 +1692,7 @@
     "web_name": "Mheuka"
   },
   {
-    "ep_next": "2.7",
+    "ep_next": "0.0",
     "form": "5.4",
     "id": 170,
     "now_cost": 49,
@@ -2889,7 +2889,7 @@
     "web_name": "Zepa"
   },
   {
-    "ep_next": "0.0",
+    "ep_next": "1.4",
     "form": "1.8",
     "id": 635,
     "now_cost": 50,
@@ -3141,7 +3141,7 @@
     "web_name": "Zambrano"
   },
   {
-    "ep_next": "5.2",
+    "ep_next": "0.0",
     "form": "7.0",
     "id": 295,
     "now_cost": 56,
@@ -3690,7 +3690,7 @@
     "web_name": "Bogle"
   },
   {
-    "ep_next": "4.4",
+    "ep_next": "3.3",
     "form": "4.4",
     "id": 331,
     "now_cost": 45,
@@ -3699,7 +3699,7 @@
     "web_name": "Gudmundsson"
   },
   {
-    "ep_next": "3.4",
+    "ep_next": "2.5",
     "form": "3.4",
     "id": 332,
     "now_cost": 46,
@@ -3816,7 +3816,7 @@
     "web_name": "Tanaka"
   },
   {
-    "ep_next": "6.6",
+    "ep_next": "4.9",
     "form": "6.6",
     "id": 346,
     "now_cost": 64,
@@ -6066,7 +6066,7 @@
     "web_name": "Brobbey"
   },
   {
-    "ep_next": "2.3",
+    "ep_next": "3.4",
     "form": "4.6",
     "id": 553,
     "now_cost": 53,
