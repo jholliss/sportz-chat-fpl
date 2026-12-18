@@ -2610,7 +2610,7 @@
     "web_name": "R\u00f6hl"
   },
   {
-    "ep_next": "2.2",
+    "ep_next": "1.7",
     "form": "2.2",
     "id": 247,
     "now_cost": 52,
@@ -4446,7 +4446,7 @@
     "web_name": "Reijnders"
   },
   {
-    "ep_next": "0.4",
+    "ep_next": "0.0",
     "form": "0.6",
     "id": 406,
     "now_cost": 53,
@@ -5967,7 +5967,7 @@
     "web_name": "Meunier"
   },
   {
-    "ep_next": "0.0",
+    "ep_next": "0.4",
     "form": "0.8",
     "id": 542,
     "now_cost": 56,
