@@ -129,7 +129,7 @@
     "ep_next": "4.5",
     "form": "4.5",
     "id": 15,
-    "now_cost": 67,
+    "now_cost": 68,
     "team": 1,
     "total_points": 77,
     "web_name": "\u00d8degaard"
@@ -1605,7 +1605,7 @@
     "ep_next": "5.0",
     "form": "5.0",
     "id": 156,
-    "now_cost": 65,
+    "now_cost": 66,
     "team": 6,
     "total_points": 71,
     "web_name": "Neto"
@@ -2658,7 +2658,7 @@
     "ep_next": "0.0",
     "form": "0.0",
     "id": 654,
-    "now_cost": 44,
+    "now_cost": 43,
     "team": 9,
     "total_points": 0,
     "web_name": "Graham"
@@ -3153,7 +3153,7 @@
     "ep_next": "0.0",
     "form": "5.8",
     "id": 295,
-    "now_cost": 56,
+    "now_cost": 55,
     "team": 11,
     "total_points": 73,
     "web_name": "McBurnie"
@@ -3243,7 +3243,7 @@
     "ep_next": "0.0",
     "form": "1.3",
     "id": 576,
-    "now_cost": 49,
+    "now_cost": 48,
     "team": 11,
     "total_points": 24,
     "web_name": "Stroud"
@@ -3639,7 +3639,7 @@
     "ep_next": "0.0",
     "form": "1.2",
     "id": 619,
-    "now_cost": 50,
+    "now_cost": 49,
     "team": 12,
     "total_points": 34,
     "web_name": "Palacios"
@@ -3828,7 +3828,7 @@
     "ep_next": "7.3",
     "form": "7.3",
     "id": 346,
-    "now_cost": 64,
+    "now_cost": 65,
     "team": 13,
     "total_points": 83,
     "web_name": "Calvert-Lewin"
@@ -4341,7 +4341,7 @@
     "ep_next": "1.8",
     "form": "1.8",
     "id": 390,
-    "now_cost": 55,
+    "now_cost": 54,
     "team": 15,
     "total_points": 39,
     "web_name": "R\u00faben"
@@ -4413,7 +4413,7 @@
     "ep_next": "0.8",
     "form": "0.8",
     "id": 398,
-    "now_cost": 68,
+    "now_cost": 67,
     "team": 15,
     "total_points": 26,
     "web_name": "Foden"
@@ -4422,7 +4422,7 @@
     "ep_next": "1.0",
     "form": "1.0",
     "id": 399,
-    "now_cost": 75,
+    "now_cost": 74,
     "team": 15,
     "total_points": 60,
     "web_name": "Cherki"
@@ -4746,7 +4746,7 @@
     "ep_next": "2.7",
     "form": "2.7",
     "id": 427,
-    "now_cost": 76,
+    "now_cost": 75,
     "team": 16,
     "total_points": 62,
     "web_name": "Mbeumo"
@@ -5772,7 +5772,7 @@
     "ep_next": "2.2",
     "form": "2.2",
     "id": 522,
-    "now_cost": 49,
+    "now_cost": 48,
     "team": 19,
     "total_points": 37,
     "web_name": "Gray"
