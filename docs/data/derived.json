@@ -118,7 +118,7 @@
       "name": "Andrew David"
     },
     {
-      "average_position": 6.25,
+      "average_position": 6.19,
       "manager_id": "8011609",
       "name": "Tom Phillips"
     },
@@ -128,7 +128,7 @@
       "name": "Robbie Paton"
     },
     {
-      "average_position": 6.94,
+      "average_position": 7,
       "manager_id": "6975918",
       "name": "James Cassidy"
     },
@@ -145,13 +145,13 @@
       "points_on_bench": 199
     },
     {
-      "manager_id": "6975918",
-      "name": "James Cassidy",
+      "manager_id": "817501",
+      "name": "Andrew David",
       "points_on_bench": 186
     },
     {
-      "manager_id": "817501",
-      "name": "Andrew David",
+      "manager_id": "6975918",
+      "name": "James Cassidy",
       "points_on_bench": 186
     },
     {
@@ -294,20 +294,20 @@
         "vs_average": -6
       },
       {
-        "gw": 11,
-        "hits": 0,
-        "manager_id": "6975918",
-        "name": "James Cassidy",
-        "points": 31,
-        "vs_average": -4
-      },
-      {
         "gw": 14,
         "hits": 0,
         "manager_id": "822375",
         "name": "Robbie Paton",
         "points": 31,
         "vs_average": -17
+      },
+      {
+        "gw": 11,
+        "hits": 0,
+        "manager_id": "6975918",
+        "name": "James Cassidy",
+        "points": 31,
+        "vs_average": -4
       },
       {
         "gw": 8,
@@ -942,17 +942,17 @@
         "total_captain_points": 182
       },
       {
-        "gain_loss_vs_optimal": -150,
-        "manager_id": "6975918",
-        "name": "James Cassidy",
-        "picked_best_captain_weeks": 4,
-        "total_captain_points": 182
-      },
-      {
         "gain_loss_vs_optimal": -193,
         "manager_id": "817501",
         "name": "Andrew David",
         "picked_best_captain_weeks": 3,
+        "total_captain_points": 182
+      },
+      {
+        "gain_loss_vs_optimal": -150,
+        "manager_id": "6975918",
+        "name": "James Cassidy",
+        "picked_best_captain_weeks": 4,
         "total_captain_points": 182
       },
       {
@@ -1308,8 +1308,8 @@
         "value": 0
       },
       {
-        "manager_id": "6975918",
-        "name": "James Cassidy",
+        "manager_id": "8011609",
+        "name": "Tom Phillips",
         "value": 0
       },
       {
@@ -1405,13 +1405,6 @@
         "points_in": 8
       },
       {
-        "gw": 5,
-        "manager_id": "6975918",
-        "name": "James Cassidy",
-        "player_in_name": "Gomez",
-        "points_in": 8
-      },
-      {
         "gw": 3,
         "manager_id": "8011609",
         "name": "Tom Phillips",
@@ -1430,6 +1423,13 @@
         "manager_id": "822375",
         "name": "Robbie Paton",
         "player_in_name": "Isak",
+        "points_in": 8
+      },
+      {
+        "gw": 5,
+        "manager_id": "6975918",
+        "name": "James Cassidy",
+        "player_in_name": "Gomez",
         "points_in": 8
       }
     ],
@@ -1872,7 +1872,7 @@
       },
       {
         "gw": 13,
-        "position": 7
+        "position": 8
       },
       {
         "gw": 14,
@@ -1938,7 +1938,7 @@
       },
       {
         "gw": 13,
-        "position": 8
+        "position": 7
       },
       {
         "gw": 14,
@@ -3702,13 +3702,13 @@
         "total_net_points": 44
       },
       {
-        "manager_id": "817501",
-        "name": "Andrew David",
+        "manager_id": "8011609",
+        "name": "Tom Phillips",
         "total_net_points": 37
       },
       {
-        "manager_id": "8011609",
-        "name": "Tom Phillips",
+        "manager_id": "817501",
+        "name": "Andrew David",
         "total_net_points": 37
       },
       {
@@ -3717,13 +3717,13 @@
         "total_net_points": 29
       },
       {
-        "manager_id": "6975918",
-        "name": "James Cassidy",
+        "manager_id": "822375",
+        "name": "Robbie Paton",
         "total_net_points": 27
       },
       {
-        "manager_id": "822375",
-        "name": "Robbie Paton",
+        "manager_id": "6975918",
+        "name": "James Cassidy",
         "total_net_points": 27
       },
       {
@@ -3765,8 +3765,8 @@
       },
       {
         "hit_points": 0,
-        "manager_id": "6975918",
-        "name": "James Cassidy",
+        "manager_id": "8011609",
+        "name": "Tom Phillips",
         "transfer_count": 18
       },
       {
@@ -3777,15 +3777,15 @@
       },
       {
         "hit_points": 0,
-        "manager_id": "8011609",
-        "name": "Tom Phillips",
-        "transfer_count": 18
-      },
-      {
-        "hit_points": 0,
         "manager_id": "822375",
         "name": "Robbie Paton",
         "transfer_count": 22
+      },
+      {
+        "hit_points": 0,
+        "manager_id": "6975918",
+        "name": "James Cassidy",
+        "transfer_count": 18
       }
     ],
     "worst_transfers": [
@@ -4552,12 +4552,12 @@
         "worst_vs_average": 0
       },
       {
-        "best_vs_average": 31,
-        "manager_id": "6975918",
-        "name": "James Cassidy",
-        "weeks_beat_average": 9,
-        "weeks_lost_to_average": 7,
-        "worst_vs_average": -13
+        "best_vs_average": 20,
+        "manager_id": "8011609",
+        "name": "Tom Phillips",
+        "weeks_beat_average": 11,
+        "weeks_lost_to_average": 4,
+        "worst_vs_average": -12
       },
       {
         "best_vs_average": 22,
@@ -4568,20 +4568,20 @@
         "worst_vs_average": -12
       },
       {
-        "best_vs_average": 20,
-        "manager_id": "8011609",
-        "name": "Tom Phillips",
-        "weeks_beat_average": 11,
-        "weeks_lost_to_average": 4,
-        "worst_vs_average": -12
-      },
-      {
         "best_vs_average": 27,
         "manager_id": "822375",
         "name": "Robbie Paton",
         "weeks_beat_average": 11,
         "weeks_lost_to_average": 4,
         "worst_vs_average": -17
+      },
+      {
+        "best_vs_average": 31,
+        "manager_id": "6975918",
+        "name": "James Cassidy",
+        "weeks_beat_average": 9,
+        "weeks_lost_to_average": 7,
+        "worst_vs_average": -13
       },
       {
         "best_vs_average": 27,
@@ -4619,10 +4619,10 @@
       "weeks_on_podium": 4
     },
     {
-      "manager_id": "6975918",
-      "name": "James Cassidy",
+      "manager_id": "8011609",
+      "name": "Tom Phillips",
       "weeks_at_top": 0,
-      "weeks_on_podium": 0
+      "weeks_on_podium": 1
     },
     {
       "manager_id": "817501",
@@ -4631,14 +4631,14 @@
       "weeks_on_podium": 3
     },
     {
-      "manager_id": "8011609",
-      "name": "Tom Phillips",
-      "weeks_at_top": 0,
-      "weeks_on_podium": 1
-    },
-    {
       "manager_id": "822375",
       "name": "Robbie Paton",
+      "weeks_at_top": 0,
+      "weeks_on_podium": 0
+    },
+    {
+      "manager_id": "6975918",
+      "name": "James Cassidy",
       "weeks_at_top": 0,
       "weeks_on_podium": 0
     },
