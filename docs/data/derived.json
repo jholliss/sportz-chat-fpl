@@ -5,20 +5,20 @@
       "manager_id": "4279888",
       "name": "Oliver Dewdney",
       "points_on_bench": 196,
-      "rank_change": 1,
-      "real_rank": 2,
-      "total_plus_bench": 1227,
-      "total_points": 1031
+      "rank_change": 0,
+      "real_rank": 1,
+      "total_plus_bench": 1241,
+      "total_points": 1045
     },
     {
       "adjusted_rank": 2,
       "manager_id": "4177980",
       "name": "James Petrie",
       "points_on_bench": 137,
-      "rank_change": -1,
-      "real_rank": 1,
-      "total_plus_bench": 1171,
-      "total_points": 1034
+      "rank_change": 0,
+      "real_rank": 2,
+      "total_plus_bench": 1174,
+      "total_points": 1037
     },
     {
       "adjusted_rank": 3,
@@ -37,8 +37,8 @@
       "points_on_bench": 129,
       "rank_change": -1,
       "real_rank": 3,
-      "total_plus_bench": 1133,
-      "total_points": 1004
+      "total_plus_bench": 1134,
+      "total_points": 1005
     },
     {
       "adjusted_rank": 5,
@@ -67,8 +67,8 @@
       "points_on_bench": 183,
       "rank_change": -1,
       "real_rank": 6,
-      "total_plus_bench": 1122,
-      "total_points": 939
+      "total_plus_bench": 1123,
+      "total_points": 940
     },
     {
       "adjusted_rank": 8,
@@ -87,13 +87,13 @@
       "points_on_bench": 111,
       "rank_change": 0,
       "real_rank": 9,
-      "total_plus_bench": 938,
-      "total_points": 827
+      "total_plus_bench": 949,
+      "total_points": 838
     }
   ],
   "average_position": [
     {
-      "average_position": 1.56,
+      "average_position": 1.5,
       "manager_id": "4279888",
       "name": "Oliver Dewdney"
     },
@@ -103,7 +103,7 @@
       "name": "James Holliss"
     },
     {
-      "average_position": 3.81,
+      "average_position": 3.88,
       "manager_id": "4177980",
       "name": "James Petrie"
     },
@@ -413,6 +413,10 @@
         {
           "captain_points": 4,
           "gw": 15
+        },
+        {
+          "captain_points": 26,
+          "gw": 16
         }
       ],
       "1212049": [
@@ -475,6 +479,10 @@
         {
           "captain_points": 12,
           "gw": 15
+        },
+        {
+          "captain_points": 26,
+          "gw": 16
         }
       ],
       "3457548": [
@@ -537,6 +545,10 @@
         {
           "captain_points": 12,
           "gw": 15
+        },
+        {
+          "captain_points": 26,
+          "gw": 16
         }
       ],
       "4177980": [
@@ -599,6 +611,10 @@
         {
           "captain_points": 12,
           "gw": 15
+        },
+        {
+          "captain_points": 26,
+          "gw": 16
         }
       ],
       "4279888": [
@@ -661,6 +677,10 @@
         {
           "captain_points": 12,
           "gw": 15
+        },
+        {
+          "captain_points": 39,
+          "gw": 16
         }
       ],
       "6975918": [
@@ -723,6 +743,10 @@
         {
           "captain_points": 12,
           "gw": 15
+        },
+        {
+          "captain_points": 26,
+          "gw": 16
         }
       ],
       "8011609": [
@@ -785,6 +809,10 @@
         {
           "captain_points": 20,
           "gw": 15
+        },
+        {
+          "captain_points": 16,
+          "gw": 16
         }
       ],
       "817501": [
@@ -847,6 +875,10 @@
         {
           "captain_points": 4,
           "gw": 15
+        },
+        {
+          "captain_points": 26,
+          "gw": 16
         }
       ],
       "822375": [
@@ -909,72 +941,76 @@
         {
           "captain_points": 6,
           "gw": 15
+        },
+        {
+          "captain_points": 26,
+          "gw": 16
         }
       ]
     },
     "summary": [
       {
-        "gain_loss_vs_optimal": -146,
+        "gain_loss_vs_optimal": -156,
         "manager_id": "4177980",
         "name": "James Petrie",
         "picked_best_captain_weeks": 4,
-        "total_captain_points": 241
+        "total_captain_points": 267
       },
       {
-        "gain_loss_vs_optimal": -196,
+        "gain_loss_vs_optimal": -198,
         "manager_id": "1004578",
         "name": "Adam Beveridge",
         "picked_best_captain_weeks": 3,
-        "total_captain_points": 205
+        "total_captain_points": 231
       },
       {
-        "gain_loss_vs_optimal": -188,
+        "gain_loss_vs_optimal": -190,
         "manager_id": "1212049",
         "name": "James Holliss",
         "picked_best_captain_weeks": 3,
-        "total_captain_points": 200
+        "total_captain_points": 226
       },
       {
-        "gain_loss_vs_optimal": -160,
+        "gain_loss_vs_optimal": -166,
         "manager_id": "4279888",
         "name": "Oliver Dewdney",
         "picked_best_captain_weeks": 2,
-        "total_captain_points": 182
+        "total_captain_points": 221
       },
       {
-        "gain_loss_vs_optimal": -193,
+        "gain_loss_vs_optimal": -195,
         "manager_id": "817501",
         "name": "Andrew David",
         "picked_best_captain_weeks": 3,
-        "total_captain_points": 182
+        "total_captain_points": 208
       },
       {
-        "gain_loss_vs_optimal": -150,
+        "gain_loss_vs_optimal": -152,
         "manager_id": "6975918",
         "name": "James Cassidy",
         "picked_best_captain_weeks": 4,
-        "total_captain_points": 182
+        "total_captain_points": 208
       },
       {
-        "gain_loss_vs_optimal": -235,
+        "gain_loss_vs_optimal": -237,
         "manager_id": "822375",
         "name": "Robbie Paton",
         "picked_best_captain_weeks": 1,
-        "total_captain_points": 170
+        "total_captain_points": 196
       },
       {
-        "gain_loss_vs_optimal": -138,
+        "gain_loss_vs_optimal": -148,
         "manager_id": "3457548",
         "name": "David Lewis",
         "picked_best_captain_weeks": 1,
-        "total_captain_points": 170
+        "total_captain_points": 196
       },
       {
-        "gain_loss_vs_optimal": -273,
+        "gain_loss_vs_optimal": -285,
         "manager_id": "8011609",
         "name": "Tom Phillips",
         "picked_best_captain_weeks": 1,
-        "total_captain_points": 128
+        "total_captain_points": 144
       }
     ]
   },
@@ -1363,6 +1399,13 @@
   "jammy": {
     "best_subs": [
       {
+        "gw": 16,
+        "manager_id": "4279888",
+        "name": "Oliver Dewdney",
+        "player_in_name": "De Cuyper",
+        "points_in": 14
+      },
+      {
         "gw": 5,
         "manager_id": "817501",
         "name": "Andrew David",
@@ -1388,6 +1431,13 @@
         "manager_id": "822375",
         "name": "Robbie Paton",
         "player_in_name": "Gomez",
+        "points_in": 11
+      },
+      {
+        "gw": 16,
+        "manager_id": "3457548",
+        "name": "David Lewis",
+        "player_in_name": "Calvert-Lewin",
         "points_in": 11
       },
       {
@@ -1417,34 +1467,20 @@
         "name": "Tom Phillips",
         "player_in_name": "Van Hecke",
         "points_in": 8
-      },
-      {
-        "gw": 5,
-        "manager_id": "822375",
-        "name": "Robbie Paton",
-        "player_in_name": "Isak",
-        "points_in": 8
-      },
-      {
-        "gw": 5,
-        "manager_id": "6975918",
-        "name": "James Cassidy",
-        "player_in_name": "Gomez",
-        "points_in": 8
       }
     ],
     "summary": [
       {
-        "manager_id": "822375",
-        "name": "Robbie Paton",
-        "sub_count": 6,
-        "total_jammy_points": 44
-      },
-      {
         "manager_id": "4279888",
         "name": "Oliver Dewdney",
-        "sub_count": 6,
-        "total_jammy_points": 31
+        "sub_count": 7,
+        "total_jammy_points": 45
+      },
+      {
+        "manager_id": "822375",
+        "name": "Robbie Paton",
+        "sub_count": 7,
+        "total_jammy_points": 45
       },
       {
         "manager_id": "817501",
@@ -1453,16 +1489,22 @@
         "total_jammy_points": 28
       },
       {
-        "manager_id": "8011609",
-        "name": "Tom Phillips",
-        "sub_count": 7,
-        "total_jammy_points": 23
+        "manager_id": "3457548",
+        "name": "David Lewis",
+        "sub_count": 9,
+        "total_jammy_points": 27
       },
       {
         "manager_id": "1212049",
         "name": "James Holliss",
-        "sub_count": 6,
-        "total_jammy_points": 22
+        "sub_count": 7,
+        "total_jammy_points": 23
+      },
+      {
+        "manager_id": "8011609",
+        "name": "Tom Phillips",
+        "sub_count": 7,
+        "total_jammy_points": 23
       },
       {
         "manager_id": "6975918",
@@ -1477,16 +1519,10 @@
         "total_jammy_points": 17
       },
       {
-        "manager_id": "3457548",
-        "name": "David Lewis",
-        "sub_count": 8,
-        "total_jammy_points": 16
-      },
-      {
         "manager_id": "4177980",
         "name": "James Petrie",
-        "sub_count": 5,
-        "total_jammy_points": 13
+        "sub_count": 6,
+        "total_jammy_points": 16
       }
     ]
   },
@@ -1752,7 +1788,7 @@
       },
       {
         "gw": 16,
-        "position": 1
+        "position": 2
       }
     ],
     "4279888": [
@@ -1818,7 +1854,7 @@
       },
       {
         "gw": 16,
-        "position": 2
+        "position": 1
       }
     ],
     "6975918": [
@@ -2089,6 +2125,13 @@
   "league_vs_global_average": {
     "best_weeks": [
       {
+        "global_average": 68,
+        "gw": 16,
+        "league_average": 91.3,
+        "league_total": 822,
+        "vs_average": 23.3
+      },
+      {
         "global_average": 58,
         "gw": 6,
         "league_average": 75.2,
@@ -2150,13 +2193,6 @@
         "league_average": 50.9,
         "league_total": 458,
         "vs_average": 4.9
-      },
-      {
-        "global_average": 35,
-        "gw": 11,
-        "league_average": 38.4,
-        "league_total": 346,
-        "vs_average": 3.4
       }
     ],
     "series": [
@@ -2264,6 +2300,13 @@
         "league_average": 60.7,
         "league_total": 546,
         "vs_average": 5.7
+      },
+      {
+        "global_average": 68,
+        "gw": 16,
+        "league_average": 91.3,
+        "league_total": 822,
+        "vs_average": 23.3
       }
     ]
   },
@@ -2331,7 +2374,7 @@
       },
       {
         "gw": 16,
-        "overall_rank": 592815
+        "overall_rank": 617410
       }
     ],
     "1212049": [
@@ -2397,7 +2440,7 @@
       },
       {
         "gw": 16,
-        "overall_rank": 530031
+        "overall_rank": 537221
       }
     ],
     "3457548": [
@@ -2463,7 +2506,7 @@
       },
       {
         "gw": 16,
-        "overall_rank": 6119019
+        "overall_rank": 5825614
       }
     ],
     "4177980": [
@@ -2529,7 +2572,7 @@
       },
       {
         "gw": 16,
-        "overall_rank": 199581
+        "overall_rank": 186494
       }
     ],
     "4279888": [
@@ -2595,7 +2638,7 @@
       },
       {
         "gw": 16,
-        "overall_rank": 224244
+        "overall_rank": 136504
       }
     ],
     "6975918": [
@@ -2661,7 +2704,7 @@
       },
       {
         "gw": 16,
-        "overall_rank": 2077269
+        "overall_rank": 2134227
       }
     ],
     "8011609": [
@@ -2727,7 +2770,7 @@
       },
       {
         "gw": 16,
-        "overall_rank": 2030458
+        "overall_rank": 2086741
       }
     ],
     "817501": [
@@ -2793,7 +2836,7 @@
       },
       {
         "gw": 16,
-        "overall_rank": 2071894
+        "overall_rank": 2128786
       }
     ],
     "822375": [
@@ -2859,7 +2902,7 @@
       },
       {
         "gw": 16,
-        "overall_rank": 2077269
+        "overall_rank": 2101699
       }
     ]
   },
@@ -3568,6 +3611,19 @@
         "time": "2026-09-11T07:23:57.616077Z"
       },
       {
+        "gw": 16,
+        "manager_id": "3457548",
+        "name": "David Lewis",
+        "net_points": 16,
+        "player_in": 453,
+        "player_in_name": "Barnes",
+        "player_out": 591,
+        "player_out_name": "Enciso",
+        "points_in": 18,
+        "points_out": 2,
+        "time": "2026-12-17T16:39:27.794535Z"
+      },
+      {
         "gw": 6,
         "manager_id": "1212049",
         "name": "James Holliss",
@@ -3659,47 +3715,34 @@
         "time": "2026-10-17T09:12:21.391209Z"
       },
       {
-        "gw": 4,
-        "manager_id": "6975918",
-        "name": "James Cassidy",
+        "gw": 16,
+        "manager_id": "822375",
+        "name": "Robbie Paton",
         "net_points": 11,
-        "player_in": 115,
-        "player_in_name": "De Cuyper",
-        "player_out": 423,
-        "player_out_name": "Shaw",
-        "points_in": 11,
-        "points_out": 0,
-        "time": "2026-09-12T10:14:12.158178Z"
-      },
-      {
-        "gw": 9,
-        "manager_id": "8011609",
-        "name": "Tom Phillips",
-        "net_points": 10,
-        "player_in": 31,
-        "player_in_name": "Konsa",
-        "player_out": 649,
-        "player_out_name": "Maitland-Niles",
-        "points_in": 10,
-        "points_out": 0,
-        "time": "2026-10-31T10:40:20.483349Z"
+        "player_in": 411,
+        "player_in_name": "Haaland",
+        "player_out": 379,
+        "player_out_name": "Isak",
+        "points_in": 13,
+        "points_out": 2,
+        "time": "2026-12-15T20:58:49.642653Z"
       }
     ],
     "net_points_summary": [
       {
-        "manager_id": "4279888",
-        "name": "Oliver Dewdney",
-        "total_net_points": 48
+        "manager_id": "1212049",
+        "name": "James Holliss",
+        "total_net_points": 53
+      },
+      {
+        "manager_id": "3457548",
+        "name": "David Lewis",
+        "total_net_points": 51
       },
       {
         "manager_id": "4177980",
         "name": "James Petrie",
         "total_net_points": 45
-      },
-      {
-        "manager_id": "1212049",
-        "name": "James Holliss",
-        "total_net_points": 44
       },
       {
         "manager_id": "8011609",
@@ -3712,24 +3755,24 @@
         "total_net_points": 37
       },
       {
-        "manager_id": "3457548",
-        "name": "David Lewis",
-        "total_net_points": 29
-      },
-      {
-        "manager_id": "822375",
-        "name": "Robbie Paton",
-        "total_net_points": 27
-      },
-      {
         "manager_id": "6975918",
         "name": "James Cassidy",
-        "total_net_points": 27
+        "total_net_points": 34
+      },
+      {
+        "manager_id": "4279888",
+        "name": "Oliver Dewdney",
+        "total_net_points": 30
       },
       {
         "manager_id": "1004578",
         "name": "Adam Beveridge",
         "total_net_points": 26
+      },
+      {
+        "manager_id": "822375",
+        "name": "Robbie Paton",
+        "total_net_points": 17
       }
     ],
     "transfers_and_hits": [
@@ -3816,6 +3859,19 @@
         "time": "2026-12-05T17:08:47.347233Z"
       },
       {
+        "gw": 16,
+        "manager_id": "822375",
+        "name": "Robbie Paton",
+        "net_points": -16,
+        "player_in": 40,
+        "player_in_name": "Rogers",
+        "player_out": 453,
+        "player_out_name": "Barnes",
+        "points_in": 2,
+        "points_out": 18,
+        "time": "2026-12-15T20:58:49.642548Z"
+      },
+      {
         "gw": 2,
         "manager_id": "6975918",
         "name": "James Cassidy",
@@ -3840,6 +3896,19 @@
         "points_in": 3,
         "points_out": 17,
         "time": "2026-09-12T11:23:03.885078Z"
+      },
+      {
+        "gw": 16,
+        "manager_id": "4279888",
+        "name": "Oliver Dewdney",
+        "net_points": -12,
+        "player_in": 366,
+        "player_in_name": "Wirtz",
+        "player_out": 453,
+        "player_out_name": "Barnes",
+        "points_in": 6,
+        "points_out": 18,
+        "time": "2026-12-13T19:16:46.018373Z"
       },
       {
         "gw": 12,
@@ -3892,32 +3961,6 @@
         "points_in": 1,
         "points_out": 10,
         "time": "2026-08-29T18:30:11.639679Z"
-      },
-      {
-        "gw": 4,
-        "manager_id": "4177980",
-        "name": "James Petrie",
-        "net_points": -8,
-        "player_in": 449,
-        "player_in_name": "Hall",
-        "player_out": 112,
-        "player_out_name": "Van Hecke",
-        "points_in": 0,
-        "points_out": 8,
-        "time": "2026-09-12T11:23:03.884651Z"
-      },
-      {
-        "gw": 4,
-        "manager_id": "4177980",
-        "name": "James Petrie",
-        "net_points": -8,
-        "player_in": 497,
-        "player_in_name": "Dubravka",
-        "player_out": 109,
-        "player_out_name": "Verbruggen",
-        "points_in": 0,
-        "points_out": 8,
-        "time": "2026-09-12T11:23:03.883909Z"
       }
     ]
   },
@@ -4597,13 +4640,13 @@
     {
       "manager_id": "4279888",
       "name": "Oliver Dewdney",
-      "weeks_at_top": 10,
+      "weeks_at_top": 11,
       "weeks_on_podium": 15
     },
     {
       "manager_id": "4177980",
       "name": "James Petrie",
-      "weeks_at_top": 2,
+      "weeks_at_top": 1,
       "weeks_on_podium": 10
     },
     {
