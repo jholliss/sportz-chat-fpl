@@ -3015,7 +3015,7 @@
     "web_name": "Ajayi"
   },
   {
-    "ep_next": "2.0",
+    "ep_next": "0.0",
     "form": "2.0",
     "id": 280,
     "now_cost": 40,
@@ -3033,7 +3033,7 @@
     "web_name": "Drameh"
   },
   {
-    "ep_next": "0.0",
+    "ep_next": "1.7",
     "form": "3.4",
     "id": 282,
     "now_cost": 40,
@@ -3699,7 +3699,7 @@
     "web_name": "Bogle"
   },
   {
-    "ep_next": "5.4",
+    "ep_next": "2.7",
     "form": "5.4",
     "id": 331,
     "now_cost": 45,
@@ -3735,7 +3735,7 @@
     "web_name": "Muharemovi\u0107"
   },
   {
-    "ep_next": "0.8",
+    "ep_next": "0.4",
     "form": "0.8",
     "id": 335,
     "now_cost": 59,
@@ -3744,7 +3744,7 @@
     "web_name": "Stach"
   },
   {
-    "ep_next": "0.0",
+    "ep_next": "0.6",
     "form": "1.2",
     "id": 336,
     "now_cost": 56,
@@ -5841,7 +5841,7 @@
     "web_name": "Mudryk"
   },
   {
-    "ep_next": "0.0",
+    "ep_next": "1.4",
     "form": "1.4",
     "id": 601,
     "now_cost": 44,
@@ -6075,7 +6075,7 @@
     "web_name": "N.Angulo"
   },
   {
-    "ep_next": "0.2",
+    "ep_next": "0.0",
     "form": "0.2",
     "id": 552,
     "now_cost": 56,
