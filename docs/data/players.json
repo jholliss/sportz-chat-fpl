@@ -1263,7 +1263,7 @@
     "ep_next": "7.0",
     "form": "7.0",
     "id": 127,
-    "now_cost": 50,
+    "now_cost": 51,
     "team": 5,
     "total_points": 89,
     "web_name": "Gomez"
@@ -1281,7 +1281,7 @@
     "ep_next": "1.6",
     "form": "1.6",
     "id": 129,
-    "now_cost": 53,
+    "now_cost": 52,
     "team": 5,
     "total_points": 57,
     "web_name": "Ayari"
@@ -1866,7 +1866,7 @@
     "ep_next": "0.0",
     "form": "0.0",
     "id": 178,
-    "now_cost": 40,
+    "now_cost": 39,
     "team": 7,
     "total_points": 0,
     "web_name": "Bidwell"
@@ -2208,7 +2208,7 @@
     "ep_next": "3.8",
     "form": "3.8",
     "id": 210,
-    "now_cost": 53,
+    "now_cost": 52,
     "team": 8,
     "total_points": 49,
     "web_name": "Wharton"
@@ -5646,7 +5646,7 @@
     "ep_next": "0.0",
     "form": "0.0",
     "id": 508,
-    "now_cost": 39,
+    "now_cost": 38,
     "team": 19,
     "total_points": 8,
     "web_name": "Davies"
