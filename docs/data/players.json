@@ -237,7 +237,7 @@
     "ep_next": "1.0",
     "form": "1.0",
     "id": 31,
-    "now_cost": 46,
+    "now_cost": 45,
     "team": 1,
     "total_points": 63,
     "web_name": "Konsa"
@@ -3090,7 +3090,7 @@
     "ep_next": "0.0",
     "form": "0.0",
     "id": 288,
-    "now_cost": 43,
+    "now_cost": 42,
     "team": 11,
     "total_points": 0,
     "web_name": "Dowell"
@@ -5529,7 +5529,7 @@
     "ep_next": "2.0",
     "form": "2.0",
     "id": 455,
-    "now_cost": 52,
+    "now_cost": 51,
     "team": 19,
     "total_points": 44,
     "web_name": "Tonali"
