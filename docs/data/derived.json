@@ -42,8 +42,8 @@
     },
     {
       "adjusted_rank": 5,
-      "manager_id": "817501",
-      "name": "Andrew David",
+      "manager_id": "6975918",
+      "name": "James Cassidy",
       "points_on_bench": 186,
       "rank_change": 2,
       "real_rank": 7,
@@ -52,8 +52,8 @@
     },
     {
       "adjusted_rank": 6,
-      "manager_id": "6975918",
-      "name": "James Cassidy",
+      "manager_id": "817501",
+      "name": "Andrew David",
       "points_on_bench": 186,
       "rank_change": 2,
       "real_rank": 8,
@@ -113,12 +113,12 @@
       "name": "Adam Beveridge"
     },
     {
-      "average_position": 5.24,
+      "average_position": 5.35,
       "manager_id": "817501",
       "name": "Andrew David"
     },
     {
-      "average_position": 6,
+      "average_position": 6.06,
       "manager_id": "8011609",
       "name": "Tom Phillips"
     },
@@ -128,7 +128,7 @@
       "name": "Robbie Paton"
     },
     {
-      "average_position": 7.24,
+      "average_position": 7.06,
       "manager_id": "6975918",
       "name": "James Cassidy"
     },
@@ -145,13 +145,13 @@
       "points_on_bench": 196
     },
     {
-      "manager_id": "817501",
-      "name": "Andrew David",
+      "manager_id": "6975918",
+      "name": "James Cassidy",
       "points_on_bench": 186
     },
     {
-      "manager_id": "6975918",
-      "name": "James Cassidy",
+      "manager_id": "817501",
+      "name": "Andrew David",
       "points_on_bench": 186
     },
     {
@@ -304,8 +304,8 @@
       {
         "gw": 17,
         "hits": 0,
-        "manager_id": "817501",
-        "name": "Andrew David",
+        "manager_id": "6975918",
+        "name": "James Cassidy",
         "points": 0,
         "vs_average": 0
       },
@@ -328,8 +328,8 @@
       {
         "gw": 17,
         "hits": 0,
-        "manager_id": "6975918",
-        "name": "James Cassidy",
+        "manager_id": "817501",
+        "name": "Andrew David",
         "points": 0,
         "vs_average": 0
       },
@@ -978,17 +978,17 @@
         "total_captain_points": 221
       },
       {
-        "gain_loss_vs_optimal": -195,
-        "manager_id": "817501",
-        "name": "Andrew David",
-        "picked_best_captain_weeks": 3,
-        "total_captain_points": 208
-      },
-      {
         "gain_loss_vs_optimal": -152,
         "manager_id": "6975918",
         "name": "James Cassidy",
         "picked_best_captain_weeks": 4,
+        "total_captain_points": 208
+      },
+      {
+        "gain_loss_vs_optimal": -195,
+        "manager_id": "817501",
+        "name": "Andrew David",
+        "picked_best_captain_weeks": 3,
         "total_captain_points": 208
       },
       {
@@ -1319,8 +1319,8 @@
         "value": 229
       },
       {
-        "manager_id": "6975918",
-        "name": "James Cassidy",
+        "manager_id": "8011609",
+        "name": "Tom Phillips",
         "value": 230
       }
     ],
@@ -1348,8 +1348,8 @@
         "value": 0
       },
       {
-        "manager_id": "817501",
-        "name": "Andrew David",
+        "manager_id": "6975918",
+        "name": "James Cassidy",
         "value": 0
       },
       {
@@ -1459,14 +1459,14 @@
         "points_in": 8
       },
       {
-        "gw": 3,
-        "manager_id": "8011609",
-        "name": "Tom Phillips",
-        "player_in_name": "Van Hecke",
+        "gw": 5,
+        "manager_id": "6975918",
+        "name": "James Cassidy",
+        "player_in_name": "Gomez",
         "points_in": 8
       },
       {
-        "gw": 4,
+        "gw": 3,
         "manager_id": "8011609",
         "name": "Tom Phillips",
         "player_in_name": "Van Hecke",
@@ -1932,7 +1932,7 @@
       },
       {
         "gw": 13,
-        "position": 8
+        "position": 7
       },
       {
         "gw": 14,
@@ -1944,11 +1944,11 @@
       },
       {
         "gw": 16,
-        "position": 8
+        "position": 7
       },
       {
         "gw": 17,
-        "position": 8
+        "position": 7
       }
     ],
     "8011609": [
@@ -2002,7 +2002,7 @@
       },
       {
         "gw": 13,
-        "position": 7
+        "position": 8
       },
       {
         "gw": 14,
@@ -2084,11 +2084,11 @@
       },
       {
         "gw": 16,
-        "position": 7
+        "position": 8
       },
       {
         "gw": 17,
-        "position": 7
+        "position": 8
       }
     ],
     "822375": [
@@ -3827,17 +3827,17 @@
         "time": "2026-10-17T09:12:21.391209Z"
       },
       {
-        "gw": 16,
-        "manager_id": "822375",
-        "name": "Robbie Paton",
+        "gw": 4,
+        "manager_id": "6975918",
+        "name": "James Cassidy",
         "net_points": 11,
-        "player_in": 411,
-        "player_in_name": "Haaland",
-        "player_out": 379,
-        "player_out_name": "Isak",
-        "points_in": 13,
-        "points_out": 2,
-        "time": "2026-12-15T20:58:49.642653Z"
+        "player_in": 115,
+        "player_in_name": "De Cuyper",
+        "player_out": 423,
+        "player_out_name": "Shaw",
+        "points_in": 11,
+        "points_out": 0,
+        "time": "2026-09-12T10:14:12.158178Z"
       }
     ],
     "net_points_summary": [
@@ -3857,13 +3857,13 @@
         "total_net_points": 45
       },
       {
-        "manager_id": "817501",
-        "name": "Andrew David",
+        "manager_id": "8011609",
+        "name": "Tom Phillips",
         "total_net_points": 37
       },
       {
-        "manager_id": "8011609",
-        "name": "Tom Phillips",
+        "manager_id": "817501",
+        "name": "Andrew David",
         "total_net_points": 37
       },
       {
@@ -3920,9 +3920,9 @@
       },
       {
         "hit_points": 0,
-        "manager_id": "817501",
-        "name": "Andrew David",
-        "transfer_count": 38
+        "manager_id": "6975918",
+        "name": "James Cassidy",
+        "transfer_count": 18
       },
       {
         "hit_points": 0,
@@ -3938,9 +3938,9 @@
       },
       {
         "hit_points": 0,
-        "manager_id": "6975918",
-        "name": "James Cassidy",
-        "transfer_count": 18
+        "manager_id": "817501",
+        "name": "Andrew David",
+        "transfer_count": 38
       }
     ],
     "worst_transfers": [
@@ -3971,19 +3971,6 @@
         "time": "2026-12-05T17:08:47.347233Z"
       },
       {
-        "gw": 16,
-        "manager_id": "822375",
-        "name": "Robbie Paton",
-        "net_points": -16,
-        "player_in": 40,
-        "player_in_name": "Rogers",
-        "player_out": 453,
-        "player_out_name": "Barnes",
-        "points_in": 2,
-        "points_out": 18,
-        "time": "2026-12-15T20:58:49.642548Z"
-      },
-      {
         "gw": 2,
         "manager_id": "6975918",
         "name": "James Cassidy",
@@ -3995,6 +3982,19 @@
         "points_in": 7,
         "points_out": 23,
         "time": "2026-08-28T17:22:21.711141Z"
+      },
+      {
+        "gw": 16,
+        "manager_id": "822375",
+        "name": "Robbie Paton",
+        "net_points": -16,
+        "player_in": 40,
+        "player_in_name": "Rogers",
+        "player_out": 453,
+        "player_out_name": "Barnes",
+        "points_in": 2,
+        "points_out": 18,
+        "time": "2026-12-15T20:58:49.642548Z"
       },
       {
         "gw": 4,
@@ -4743,12 +4743,12 @@
         "worst_vs_average": 0
       },
       {
-        "best_vs_average": 22,
-        "manager_id": "817501",
-        "name": "Andrew David",
-        "weeks_beat_average": 10,
-        "weeks_lost_to_average": 5,
-        "worst_vs_average": -12
+        "best_vs_average": 28,
+        "manager_id": "6975918",
+        "name": "James Cassidy",
+        "weeks_beat_average": 9,
+        "weeks_lost_to_average": 7,
+        "worst_vs_average": -13
       },
       {
         "best_vs_average": 20,
@@ -4767,12 +4767,12 @@
         "worst_vs_average": -17
       },
       {
-        "best_vs_average": 28,
-        "manager_id": "6975918",
-        "name": "James Cassidy",
-        "weeks_beat_average": 9,
-        "weeks_lost_to_average": 7,
-        "worst_vs_average": -13
+        "best_vs_average": 22,
+        "manager_id": "817501",
+        "name": "Andrew David",
+        "weeks_beat_average": 10,
+        "weeks_lost_to_average": 5,
+        "worst_vs_average": -12
       },
       {
         "best_vs_average": 34,
@@ -4810,10 +4810,10 @@
       "weeks_on_podium": 4
     },
     {
-      "manager_id": "817501",
-      "name": "Andrew David",
+      "manager_id": "6975918",
+      "name": "James Cassidy",
       "weeks_at_top": 0,
-      "weeks_on_podium": 3
+      "weeks_on_podium": 0
     },
     {
       "manager_id": "8011609",
@@ -4828,10 +4828,10 @@
       "weeks_on_podium": 0
     },
     {
-      "manager_id": "6975918",
-      "name": "James Cassidy",
+      "manager_id": "817501",
+      "name": "Andrew David",
       "weeks_at_top": 0,
-      "weeks_on_podium": 0
+      "weeks_on_podium": 3
     },
     {
       "manager_id": "3457548",
