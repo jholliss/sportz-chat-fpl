@@ -1,11 +1,11 @@
 [
   {
-    "ep_next": "2.0",
-    "form": "2.0",
+    "ep_next": "2.2",
+    "form": "2.2",
     "id": 1,
     "now_cost": 62,
     "team": 1,
-    "total_points": 73,
+    "total_points": 74,
     "web_name": "Raya"
   },
   {
@@ -27,30 +27,30 @@
     "web_name": "Meslier"
   },
   {
-    "ep_next": "3.5",
-    "form": "3.5",
+    "ep_next": "3.3",
+    "form": "3.3",
     "id": 4,
     "now_cost": 84,
     "team": 1,
-    "total_points": 88,
+    "total_points": 87,
     "web_name": "Gabriel"
   },
   {
-    "ep_next": "1.7",
-    "form": "1.7",
+    "ep_next": "1.8",
+    "form": "1.8",
     "id": 5,
     "now_cost": 65,
     "team": 1,
-    "total_points": 25,
+    "total_points": 26,
     "web_name": "J.Timber"
   },
   {
-    "ep_next": "1.0",
-    "form": "1.0",
+    "ep_next": "1.5",
+    "form": "1.5",
     "id": 6,
     "now_cost": 59,
     "team": 1,
-    "total_points": 6,
+    "total_points": 9,
     "web_name": "Saliba"
   },
   {
@@ -63,30 +63,30 @@
     "web_name": "Lewis-Skelly"
   },
   {
-    "ep_next": "1.3",
-    "form": "1.3",
+    "ep_next": "1.2",
+    "form": "1.2",
     "id": 8,
     "now_cost": 55,
     "team": 1,
-    "total_points": 66,
+    "total_points": 65,
     "web_name": "Calafiori"
   },
   {
-    "ep_next": "2.0",
-    "form": "2.0",
+    "ep_next": "2.2",
+    "form": "2.2",
     "id": 9,
     "now_cost": 52,
     "team": 1,
-    "total_points": 17,
+    "total_points": 18,
     "web_name": "Hincapie"
   },
   {
-    "ep_next": "3.2",
-    "form": "3.2",
+    "ep_next": "3.0",
+    "form": "3.0",
     "id": 10,
     "now_cost": 52,
     "team": 1,
-    "total_points": 61,
+    "total_points": 60,
     "web_name": "White"
   },
   {
@@ -108,48 +108,48 @@
     "web_name": "Saka"
   },
   {
-    "ep_next": "3.0",
-    "form": "3.0",
+    "ep_next": "2.7",
+    "form": "2.7",
     "id": 13,
     "now_cost": 74,
     "team": 1,
-    "total_points": 71,
+    "total_points": 69,
     "web_name": "Rice"
   },
   {
-    "ep_next": "2.7",
-    "form": "2.7",
+    "ep_next": "2.8",
+    "form": "2.8",
     "id": 14,
     "now_cost": 62,
     "team": 1,
-    "total_points": 35,
+    "total_points": 36,
     "web_name": "Eze"
   },
   {
-    "ep_next": "4.2",
-    "form": "4.2",
+    "ep_next": "4.7",
+    "form": "4.7",
     "id": 15,
     "now_cost": 68,
     "team": 1,
-    "total_points": 80,
+    "total_points": 83,
     "web_name": "\u00d8degaard"
   },
   {
-    "ep_next": "1.8",
-    "form": "1.8",
+    "ep_next": "2.0",
+    "form": "2.0",
     "id": 16,
     "now_cost": 62,
     "team": 1,
-    "total_points": 41,
+    "total_points": 42,
     "web_name": "Madueke"
   },
   {
-    "ep_next": "1.5",
-    "form": "1.5",
+    "ep_next": "1.7",
+    "form": "1.7",
     "id": 17,
     "now_cost": 56,
     "team": 1,
-    "total_points": 21,
+    "total_points": 22,
     "web_name": "Merino"
   },
   {
@@ -171,12 +171,12 @@
     "web_name": "Zubimendi"
   },
   {
-    "ep_next": "0.7",
-    "form": "0.7",
+    "ep_next": "0.5",
+    "form": "0.5",
     "id": 20,
     "now_cost": 52,
     "team": 1,
-    "total_points": 6,
+    "total_points": 5,
     "web_name": "Dowman"
   },
   {
@@ -207,21 +207,21 @@
     "web_name": "Nelson"
   },
   {
-    "ep_next": "0.8",
-    "form": "0.8",
+    "ep_next": "1.0",
+    "form": "1.0",
     "id": 25,
     "now_cost": 69,
     "team": 1,
-    "total_points": 16,
+    "total_points": 17,
     "web_name": "Gy\u00f6keres"
   },
   {
-    "ep_next": "4.3",
-    "form": "4.3",
+    "ep_next": "5.7",
+    "form": "5.7",
     "id": 26,
     "now_cost": 75,
     "team": 1,
-    "total_points": 66,
+    "total_points": 74,
     "web_name": "Havertz"
   },
   {
@@ -252,12 +252,12 @@
     "web_name": "Bruno G."
   },
   {
-    "ep_next": "3.0",
-    "form": "3.0",
+    "ep_next": "3.3",
+    "form": "3.3",
     "id": 557,
     "now_cost": 60,
     "team": 1,
-    "total_points": 41,
+    "total_points": 43,
     "web_name": "Tzolis"
   },
   {
@@ -1449,8 +1449,8 @@
     "web_name": "Ibrahim"
   },
   {
-    "ep_next": "2.5",
-    "form": "2.5",
+    "ep_next": "2.6",
+    "form": "2.6",
     "id": 28,
     "now_cost": 49,
     "team": 6,
@@ -1458,8 +1458,8 @@
     "web_name": "Martinez"
   },
   {
-    "ep_next": "4.0",
-    "form": "4.0",
+    "ep_next": "4.4",
+    "form": "4.4",
     "id": 40,
     "now_cost": 81,
     "team": 6,
@@ -1476,8 +1476,8 @@
     "web_name": "Henderson"
   },
   {
-    "ep_next": "1.3",
-    "form": "1.3",
+    "ep_next": "1.4",
+    "form": "1.4",
     "id": 136,
     "now_cost": 57,
     "team": 6,
@@ -1521,8 +1521,8 @@
     "web_name": "Chalobah"
   },
   {
-    "ep_next": "2.5",
-    "form": "2.5",
+    "ep_next": "3.0",
+    "form": "3.0",
     "id": 144,
     "now_cost": 47,
     "team": 6,
@@ -1530,8 +1530,8 @@
     "web_name": "Gusto"
   },
   {
-    "ep_next": "0.0",
-    "form": "0.0",
+    "ep_next": "0.2",
+    "form": "0.2",
     "id": 145,
     "now_cost": 50,
     "team": 6,
@@ -1557,8 +1557,8 @@
     "web_name": "Hato"
   },
   {
-    "ep_next": "3.0",
-    "form": "3.0",
+    "ep_next": "3.4",
+    "form": "3.4",
     "id": 149,
     "now_cost": 48,
     "team": 6,
@@ -1575,8 +1575,8 @@
     "web_name": "M.Sarr"
   },
   {
-    "ep_next": "2.8",
-    "form": "2.8",
+    "ep_next": "3.2",
+    "form": "3.2",
     "id": 151,
     "now_cost": 45,
     "team": 6,
@@ -1584,8 +1584,8 @@
     "web_name": "Acheampong"
   },
   {
-    "ep_next": "1.3",
-    "form": "1.3",
+    "ep_next": "1.4",
+    "form": "1.4",
     "id": 152,
     "now_cost": 52,
     "team": 6,
@@ -1593,8 +1593,8 @@
     "web_name": "Palestra"
   },
   {
-    "ep_next": "3.8",
-    "form": "3.8",
+    "ep_next": "4.2",
+    "form": "4.2",
     "id": 154,
     "now_cost": 95,
     "team": 6,
@@ -1602,8 +1602,8 @@
     "web_name": "Palmer"
   },
   {
-    "ep_next": "5.5",
-    "form": "5.5",
+    "ep_next": "4.8",
+    "form": "4.8",
     "id": 156,
     "now_cost": 66,
     "team": 6,
@@ -1611,8 +1611,8 @@
     "web_name": "Neto"
   },
   {
-    "ep_next": "3.3",
-    "form": "3.3",
+    "ep_next": "4.0",
+    "form": "4.0",
     "id": 157,
     "now_cost": 63,
     "team": 6,
@@ -1629,8 +1629,8 @@
     "web_name": "Gittens"
   },
   {
-    "ep_next": "5.2",
-    "form": "5.2",
+    "ep_next": "5.4",
+    "form": "5.4",
     "id": 159,
     "now_cost": 53,
     "team": 6,
@@ -1638,8 +1638,8 @@
     "web_name": "Caicedo"
   },
   {
-    "ep_next": "2.5",
-    "form": "2.5",
+    "ep_next": "2.2",
+    "form": "2.2",
     "id": 161,
     "now_cost": 50,
     "team": 6,
@@ -1656,8 +1656,8 @@
     "web_name": "D.Essugo"
   },
   {
-    "ep_next": "0.3",
-    "form": "0.3",
+    "ep_next": "0.2",
+    "form": "0.2",
     "id": 164,
     "now_cost": 52,
     "team": 6,
@@ -1665,8 +1665,8 @@
     "web_name": "Quenda"
   },
   {
-    "ep_next": "2.2",
-    "form": "3.0",
+    "ep_next": "2.7",
+    "form": "3.6",
     "id": 165,
     "now_cost": 76,
     "team": 6,
@@ -1693,7 +1693,7 @@
   },
   {
     "ep_next": "0.0",
-    "form": "3.2",
+    "form": "1.4",
     "id": 170,
     "now_cost": 49,
     "team": 6,
@@ -1701,8 +1701,8 @@
     "web_name": "Emegha"
   },
   {
-    "ep_next": "0.5",
-    "form": "0.5",
+    "ep_next": "0.6",
+    "form": "0.6",
     "id": 200,
     "now_cost": 58,
     "team": 6,
@@ -1728,8 +1728,8 @@
     "web_name": "Anselmino"
   },
   {
-    "ep_next": "1.0",
-    "form": "1.0",
+    "ep_next": "1.2",
+    "form": "1.2",
     "id": 568,
     "now_cost": 53,
     "team": 6,
@@ -1737,8 +1737,8 @@
     "web_name": "Barco"
   },
   {
-    "ep_next": "2.0",
-    "form": "2.0",
+    "ep_next": "2.2",
+    "form": "2.2",
     "id": 583,
     "now_cost": 49,
     "team": 6,
@@ -1771,6 +1771,15 @@
     "team": 6,
     "total_points": 0,
     "web_name": "Subuloye"
+  },
+  {
+    "ep_next": "1.3",
+    "form": "0.0",
+    "id": 690,
+    "now_cost": 45,
+    "team": 6,
+    "total_points": 0,
+    "web_name": "Watson"
   },
   {
     "ep_next": "2.2",
@@ -2106,30 +2115,30 @@
     "web_name": "Mfuni"
   },
   {
-    "ep_next": "0.8",
-    "form": "0.8",
+    "ep_next": "1.0",
+    "form": "1.0",
     "id": 42,
     "now_cost": 53,
     "team": 8,
-    "total_points": 8,
+    "total_points": 9,
     "web_name": "Guessand"
   },
   {
-    "ep_next": "2.5",
-    "form": "2.5",
+    "ep_next": "3.7",
+    "form": "3.7",
     "id": 153,
     "now_cost": 44,
     "team": 8,
-    "total_points": 26,
+    "total_points": 33,
     "web_name": "Disasi"
   },
   {
-    "ep_next": "2.2",
-    "form": "2.2",
+    "ep_next": "2.7",
+    "form": "2.7",
     "id": 198,
     "now_cost": 49,
     "team": 8,
-    "total_points": 25,
+    "total_points": 28,
     "web_name": "Henderson"
   },
   {
@@ -2142,30 +2151,30 @@
     "web_name": "Benitez"
   },
   {
-    "ep_next": "1.8",
-    "form": "1.8",
+    "ep_next": "2.3",
+    "form": "2.3",
     "id": 202,
     "now_cost": 48,
     "team": 8,
-    "total_points": 41,
+    "total_points": 44,
     "web_name": "Richards"
   },
   {
-    "ep_next": "1.7",
-    "form": "1.7",
+    "ep_next": "1.5",
+    "form": "1.5",
     "id": 203,
     "now_cost": 47,
     "team": 8,
-    "total_points": 26,
+    "total_points": 25,
     "web_name": "Canvot"
   },
   {
-    "ep_next": "0.5",
-    "form": "0.5",
+    "ep_next": "0.7",
+    "form": "0.7",
     "id": 204,
     "now_cost": 42,
     "team": 8,
-    "total_points": 37,
+    "total_points": 38,
     "web_name": "Mitchell"
   },
   {
@@ -2205,21 +2214,21 @@
     "web_name": "Sarr"
   },
   {
-    "ep_next": "3.3",
-    "form": "3.3",
+    "ep_next": "3.5",
+    "form": "3.5",
     "id": 210,
     "now_cost": 52,
     "team": 8,
-    "total_points": 50,
+    "total_points": 51,
     "web_name": "Wharton"
   },
   {
-    "ep_next": "4.0",
-    "form": "4.0",
+    "ep_next": "4.5",
+    "form": "4.5",
     "id": 211,
     "now_cost": 55,
     "team": 8,
-    "total_points": 64,
+    "total_points": 67,
     "web_name": "Yeremy"
   },
   {
@@ -2232,21 +2241,21 @@
     "web_name": "Hughes"
   },
   {
-    "ep_next": "2.7",
-    "form": "2.7",
+    "ep_next": "2.8",
+    "form": "2.8",
     "id": 213,
     "now_cost": 48,
     "team": 8,
-    "total_points": 31,
+    "total_points": 32,
     "web_name": "Lerma"
   },
   {
-    "ep_next": "2.5",
-    "form": "2.5",
+    "ep_next": "3.5",
+    "form": "3.5",
     "id": 214,
     "now_cost": 50,
     "team": 8,
-    "total_points": 53,
+    "total_points": 59,
     "web_name": "Kamada"
   },
   {
@@ -2313,12 +2322,12 @@
     "web_name": "Drakes-Thomas"
   },
   {
-    "ep_next": "1.2",
-    "form": "1.2",
+    "ep_next": "1.3",
+    "form": "1.3",
     "id": 222,
     "now_cost": 59,
     "team": 8,
-    "total_points": 40,
+    "total_points": 41,
     "web_name": "Strand Larsen"
   },
   {
@@ -2331,12 +2340,12 @@
     "web_name": "Mateta"
   },
   {
-    "ep_next": "0.5",
-    "form": "0.5",
+    "ep_next": "0.7",
+    "form": "0.7",
     "id": 224,
     "now_cost": 52,
     "team": 8,
-    "total_points": 21,
+    "total_points": 22,
     "web_name": "Nketiah"
   },
   {
@@ -2376,21 +2385,21 @@
     "web_name": "Tomiyasu"
   },
   {
-    "ep_next": "0.5",
-    "form": "0.5",
+    "ep_next": "1.0",
+    "form": "1.0",
     "id": 588,
     "now_cost": 49,
     "team": 8,
-    "total_points": 27,
+    "total_points": 30,
     "web_name": "Khalaili"
   },
   {
-    "ep_next": "0.2",
-    "form": "0.2",
+    "ep_next": "0.3",
+    "form": "0.3",
     "id": 595,
     "now_cost": 48,
     "team": 8,
-    "total_points": 3,
+    "total_points": 4,
     "web_name": "Gozo"
   },
   {
@@ -2437,6 +2446,15 @@
     "team": 8,
     "total_points": 0,
     "web_name": "Benetton"
+  },
+  {
+    "ep_next": "1.3",
+    "form": "0.0",
+    "id": 691,
+    "now_cost": 40,
+    "team": 8,
+    "total_points": 0,
+    "web_name": "Benamar"
   },
   {
     "ep_next": "0.0",
@@ -4653,7 +4671,7 @@
     "web_name": "Heaton"
   },
   {
-    "ep_next": "1.7",
+    "ep_next": "1.3",
     "form": "1.7",
     "id": 415,
     "now_cost": 57,
@@ -5238,8 +5256,8 @@
     "web_name": "Delap"
   },
   {
-    "ep_next": "3.3",
-    "form": "3.3",
+    "ep_next": "3.2",
+    "form": "3.2",
     "id": 201,
     "now_cost": 52,
     "team": 18,
@@ -5247,8 +5265,8 @@
     "web_name": "Mu\u00f1oz"
   },
   {
-    "ep_next": "2.3",
-    "form": "2.3",
+    "ep_next": "2.6",
+    "form": "2.6",
     "id": 467,
     "now_cost": 49,
     "team": 18,
@@ -5265,8 +5283,8 @@
     "web_name": "John"
   },
   {
-    "ep_next": "1.8",
-    "form": "1.8",
+    "ep_next": "2.0",
+    "form": "2.0",
     "id": 469,
     "now_cost": 47,
     "team": 18,
@@ -5310,8 +5328,8 @@
     "web_name": "Aina"
   },
   {
-    "ep_next": "2.5",
-    "form": "2.5",
+    "ep_next": "2.8",
+    "form": "2.8",
     "id": 474,
     "now_cost": 44,
     "team": 18,
@@ -5346,8 +5364,8 @@
     "web_name": "Abbott"
   },
   {
-    "ep_next": "0.7",
-    "form": "0.7",
+    "ep_next": "0.8",
+    "form": "0.8",
     "id": 478,
     "now_cost": 44,
     "team": 18,
@@ -5364,8 +5382,8 @@
     "web_name": "Bindon"
   },
   {
-    "ep_next": "5.0",
-    "form": "5.0",
+    "ep_next": "3.4",
+    "form": "3.4",
     "id": 480,
     "now_cost": 80,
     "team": 18,
@@ -5373,8 +5391,8 @@
     "web_name": "Gibbs-White"
   },
   {
-    "ep_next": "0.3",
-    "form": "0.3",
+    "ep_next": "0.4",
+    "form": "0.4",
     "id": 482,
     "now_cost": 57,
     "team": 18,
@@ -5382,8 +5400,8 @@
     "web_name": "Hudson-Odoi"
   },
   {
-    "ep_next": "4.0",
-    "form": "4.0",
+    "ep_next": "4.6",
+    "form": "4.6",
     "id": 483,
     "now_cost": 54,
     "team": 18,
@@ -5409,8 +5427,8 @@
     "web_name": "Bakwa"
   },
   {
-    "ep_next": "0.8",
-    "form": "0.8",
+    "ep_next": "0.2",
+    "form": "0.2",
     "id": 486,
     "now_cost": 55,
     "team": 18,
@@ -5427,8 +5445,8 @@
     "web_name": "Dominguez"
   },
   {
-    "ep_next": "2.2",
-    "form": "2.2",
+    "ep_next": "2.6",
+    "form": "2.6",
     "id": 488,
     "now_cost": 46,
     "team": 18,
@@ -5436,8 +5454,8 @@
     "web_name": "I.Sangar\u00e9"
   },
   {
-    "ep_next": "2.5",
-    "form": "2.5",
+    "ep_next": "2.8",
+    "form": "2.8",
     "id": 489,
     "now_cost": 43,
     "team": 18,
@@ -5446,7 +5464,7 @@
   },
   {
     "ep_next": "0.0",
-    "form": "0.7",
+    "form": "0.6",
     "id": 490,
     "now_cost": 56,
     "team": 18,
@@ -5454,8 +5472,8 @@
     "web_name": "Wood"
   },
   {
-    "ep_next": "2.0",
-    "form": "2.0",
+    "ep_next": "1.2",
+    "form": "1.2",
     "id": 491,
     "now_cost": 56,
     "team": 18,
@@ -5472,8 +5490,8 @@
     "web_name": "Kalimuendo"
   },
   {
-    "ep_next": "3.7",
-    "form": "3.7",
+    "ep_next": "3.4",
+    "form": "3.4",
     "id": 558,
     "now_cost": 49,
     "team": 18,
@@ -5481,8 +5499,8 @@
     "web_name": "Schlager"
   },
   {
-    "ep_next": "2.7",
-    "form": "2.7",
+    "ep_next": "3.2",
+    "form": "3.2",
     "id": 581,
     "now_cost": 53,
     "team": 18,
