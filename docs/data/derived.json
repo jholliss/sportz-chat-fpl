@@ -14,59 +14,59 @@
       "adjusted_rank": 2,
       "manager_id": "4177980",
       "name": "James Petrie",
-      "points_on_bench": 137,
+      "points_on_bench": 148,
       "rank_change": 0,
       "real_rank": 2,
-      "total_plus_bench": 1174,
+      "total_plus_bench": 1185,
       "total_points": 1037
     },
     {
       "adjusted_rank": 3,
       "manager_id": "1004578",
       "name": "Adam Beveridge",
-      "points_on_bench": 157,
+      "points_on_bench": 169,
       "rank_change": 1,
       "real_rank": 4,
-      "total_plus_bench": 1157,
+      "total_plus_bench": 1169,
       "total_points": 1000
     },
     {
       "adjusted_rank": 4,
-      "manager_id": "1212049",
-      "name": "James Holliss",
-      "points_on_bench": 129,
-      "rank_change": -1,
-      "real_rank": 3,
-      "total_plus_bench": 1134,
-      "total_points": 1005
+      "manager_id": "6975918",
+      "name": "James Cassidy",
+      "points_on_bench": 204,
+      "rank_change": 3,
+      "real_rank": 7,
+      "total_plus_bench": 1143,
+      "total_points": 939
     },
     {
       "adjusted_rank": 5,
-      "manager_id": "6975918",
-      "name": "James Cassidy",
-      "points_on_bench": 186,
-      "rank_change": 2,
-      "real_rank": 7,
-      "total_plus_bench": 1125,
+      "manager_id": "817501",
+      "name": "Andrew David",
+      "points_on_bench": 197,
+      "rank_change": 3,
+      "real_rank": 8,
+      "total_plus_bench": 1136,
       "total_points": 939
     },
     {
       "adjusted_rank": 6,
-      "manager_id": "817501",
-      "name": "Andrew David",
-      "points_on_bench": 186,
-      "rank_change": 2,
-      "real_rank": 8,
-      "total_plus_bench": 1125,
-      "total_points": 939
+      "manager_id": "1212049",
+      "name": "James Holliss",
+      "points_on_bench": 129,
+      "rank_change": -3,
+      "real_rank": 3,
+      "total_plus_bench": 1134,
+      "total_points": 1005
     },
     {
       "adjusted_rank": 7,
       "manager_id": "822375",
       "name": "Robbie Paton",
       "points_on_bench": 183,
-      "rank_change": -1,
-      "real_rank": 6,
+      "rank_change": -2,
+      "real_rank": 5,
       "total_plus_bench": 1123,
       "total_points": 940
     },
@@ -74,20 +74,20 @@
       "adjusted_rank": 8,
       "manager_id": "8011609",
       "name": "Tom Phillips",
-      "points_on_bench": 111,
-      "rank_change": -3,
-      "real_rank": 5,
-      "total_plus_bench": 1051,
+      "points_on_bench": 116,
+      "rank_change": -2,
+      "real_rank": 6,
+      "total_plus_bench": 1056,
       "total_points": 940
     },
     {
       "adjusted_rank": 9,
       "manager_id": "3457548",
       "name": "David Lewis",
-      "points_on_bench": 111,
+      "points_on_bench": 129,
       "rank_change": 0,
       "real_rank": 9,
-      "total_plus_bench": 949,
+      "total_plus_bench": 967,
       "total_points": 838
     }
   ],
@@ -118,12 +118,12 @@
       "name": "Andrew David"
     },
     {
-      "average_position": 6.06,
+      "average_position": 6.18,
       "manager_id": "8011609",
       "name": "Tom Phillips"
     },
     {
-      "average_position": 6.59,
+      "average_position": 6.47,
       "manager_id": "822375",
       "name": "Robbie Paton"
     },
@@ -140,19 +140,19 @@
   ],
   "bench_leaderboard": [
     {
-      "manager_id": "4279888",
-      "name": "Oliver Dewdney",
-      "points_on_bench": 196
-    },
-    {
       "manager_id": "6975918",
       "name": "James Cassidy",
-      "points_on_bench": 186
+      "points_on_bench": 204
     },
     {
       "manager_id": "817501",
       "name": "Andrew David",
-      "points_on_bench": 186
+      "points_on_bench": 197
+    },
+    {
+      "manager_id": "4279888",
+      "name": "Oliver Dewdney",
+      "points_on_bench": 196
     },
     {
       "manager_id": "822375",
@@ -162,12 +162,12 @@
     {
       "manager_id": "1004578",
       "name": "Adam Beveridge",
-      "points_on_bench": 157
+      "points_on_bench": 169
     },
     {
       "manager_id": "4177980",
       "name": "James Petrie",
-      "points_on_bench": 137
+      "points_on_bench": 148
     },
     {
       "manager_id": "1212049",
@@ -175,14 +175,14 @@
       "points_on_bench": 129
     },
     {
-      "manager_id": "8011609",
-      "name": "Tom Phillips",
-      "points_on_bench": 111
-    },
-    {
       "manager_id": "3457548",
       "name": "David Lewis",
-      "points_on_bench": 111
+      "points_on_bench": 129
+    },
+    {
+      "manager_id": "8011609",
+      "name": "Tom Phillips",
+      "points_on_bench": 116
     }
   ],
   "best_worst_scores": {
@@ -270,84 +270,84 @@
     ],
     "worst_10": [
       {
-        "gw": 17,
-        "hits": -8,
-        "manager_id": "4279888",
-        "name": "Oliver Dewdney",
-        "points": 0,
-        "vs_average": 0
-      },
-      {
-        "gw": 17,
-        "hits": 0,
-        "manager_id": "4177980",
-        "name": "James Petrie",
-        "points": 0,
-        "vs_average": 0
-      },
-      {
-        "gw": 17,
-        "hits": 0,
-        "manager_id": "1212049",
-        "name": "James Holliss",
-        "points": 0,
-        "vs_average": 0
-      },
-      {
-        "gw": 17,
-        "hits": 0,
-        "manager_id": "1004578",
-        "name": "Adam Beveridge",
-        "points": 0,
-        "vs_average": 0
-      },
-      {
-        "gw": 17,
-        "hits": 0,
-        "manager_id": "6975918",
-        "name": "James Cassidy",
-        "points": 0,
-        "vs_average": 0
-      },
-      {
-        "gw": 17,
-        "hits": 0,
-        "manager_id": "8011609",
-        "name": "Tom Phillips",
-        "points": 0,
-        "vs_average": 0
-      },
-      {
-        "gw": 17,
-        "hits": 0,
-        "manager_id": "822375",
-        "name": "Robbie Paton",
-        "points": 0,
-        "vs_average": 0
-      },
-      {
-        "gw": 17,
-        "hits": 0,
-        "manager_id": "817501",
-        "name": "Andrew David",
-        "points": 0,
-        "vs_average": 0
-      },
-      {
-        "gw": 17,
-        "hits": 0,
-        "manager_id": "3457548",
-        "name": "David Lewis",
-        "points": 0,
-        "vs_average": 0
-      },
-      {
         "gw": 8,
         "hits": 0,
         "manager_id": "3457548",
         "name": "David Lewis",
         "points": 19,
         "vs_average": -26
+      },
+      {
+        "gw": 11,
+        "hits": 0,
+        "manager_id": "817501",
+        "name": "Andrew David",
+        "points": 28,
+        "vs_average": -7
+      },
+      {
+        "gw": 11,
+        "hits": 0,
+        "manager_id": "3457548",
+        "name": "David Lewis",
+        "points": 29,
+        "vs_average": -6
+      },
+      {
+        "gw": 11,
+        "hits": 0,
+        "manager_id": "6975918",
+        "name": "James Cassidy",
+        "points": 31,
+        "vs_average": -4
+      },
+      {
+        "gw": 14,
+        "hits": 0,
+        "manager_id": "822375",
+        "name": "Robbie Paton",
+        "points": 31,
+        "vs_average": -17
+      },
+      {
+        "gw": 8,
+        "hits": 0,
+        "manager_id": "6975918",
+        "name": "James Cassidy",
+        "points": 32,
+        "vs_average": -13
+      },
+      {
+        "gw": 8,
+        "hits": 0,
+        "manager_id": "4279888",
+        "name": "Oliver Dewdney",
+        "points": 34,
+        "vs_average": -11
+      },
+      {
+        "gw": 11,
+        "hits": 0,
+        "manager_id": "4177980",
+        "name": "James Petrie",
+        "points": 35,
+        "vs_average": 0
+      },
+      {
+        "gw": 8,
+        "hits": 0,
+        "manager_id": "1212049",
+        "name": "James Holliss",
+        "points": 35,
+        "vs_average": -10
+      },
+      {
+        "gw": 14,
+        "hits": 0,
+        "manager_id": "817501",
+        "name": "Andrew David",
+        "points": 36,
+        "vs_average": -12
       }
     ]
   },
@@ -1025,7 +1025,7 @@
       },
       "1212049": {
         "chips": {
-          "Bench Boost": 0,
+          "Bench Boost": 36,
           "Wildcard1": 10
         },
         "name": "James Holliss"
@@ -1046,7 +1046,7 @@
       },
       "4279888": {
         "chips": {
-          "Bench Boost": 0,
+          "Bench Boost": 33,
           "Free Hit": 0,
           "Triple Captain": 43,
           "Wildcard1": 28
@@ -1069,7 +1069,7 @@
       },
       "817501": {
         "chips": {
-          "Free Hit": 0,
+          "Free Hit": 7,
           "Triple Captain": 3,
           "Wildcard1": 22
         },
@@ -1077,7 +1077,7 @@
       },
       "822375": {
         "chips": {
-          "Bench Boost": 0,
+          "Bench Boost": 14,
           "Triple Captain": 27,
           "Wildcard1": 4
         },
@@ -1131,6 +1131,15 @@
         "vs_average": 10
       },
       {
+        "chip": "bboost",
+        "chip_label": "Bench Boost",
+        "gw": 17,
+        "manager_id": "1212049",
+        "name": "James Holliss",
+        "points": 78,
+        "vs_average": 36
+      },
+      {
         "chip": "wildcard",
         "chip_label": "Wildcard1",
         "gw": 9,
@@ -1138,6 +1147,15 @@
         "name": "Oliver Dewdney",
         "points": 75,
         "vs_average": 28
+      },
+      {
+        "chip": "bboost",
+        "chip_label": "Bench Boost",
+        "gw": 17,
+        "manager_id": "4279888",
+        "name": "Oliver Dewdney",
+        "points": 75,
+        "vs_average": 33
       },
       {
         "chip": "wildcard",
@@ -1156,24 +1174,6 @@
         "name": "James Petrie",
         "points": 71,
         "vs_average": 16
-      },
-      {
-        "chip": "wildcard",
-        "chip_label": "Wildcard1",
-        "gw": 4,
-        "manager_id": "1004578",
-        "name": "Adam Beveridge",
-        "points": 71,
-        "vs_average": 2
-      },
-      {
-        "chip": "wildcard",
-        "chip_label": "Wildcard1",
-        "gw": 6,
-        "manager_id": "3457548",
-        "name": "David Lewis",
-        "points": 71,
-        "vs_average": 13
       }
     ],
     "triple_captain_points": [
@@ -1235,110 +1235,110 @@
   },
   "consistency": [
     {
-      "consistency_stdev": 18.62,
+      "consistency_stdev": 12.55,
       "manager_id": "8011609",
-      "mean_points": 55.29,
+      "mean_points": 58.41,
       "name": "Tom Phillips"
     },
     {
-      "consistency_stdev": 20.98,
-      "manager_id": "822375",
-      "mean_points": 55.29,
-      "name": "Robbie Paton"
-    },
-    {
-      "consistency_stdev": 21.08,
+      "consistency_stdev": 15.37,
       "manager_id": "1004578",
-      "mean_points": 59.76,
+      "mean_points": 62.53,
       "name": "Adam Beveridge"
     },
     {
-      "consistency_stdev": 22.01,
+      "consistency_stdev": 15.8,
+      "manager_id": "822375",
+      "mean_points": 58.59,
+      "name": "Robbie Paton"
+    },
+    {
+      "consistency_stdev": 17.29,
       "manager_id": "817501",
-      "mean_points": 55.24,
+      "mean_points": 58.12,
       "name": "Andrew David"
     },
     {
-      "consistency_stdev": 22.83,
+      "consistency_stdev": 18.22,
       "manager_id": "6975918",
-      "mean_points": 55.24,
+      "mean_points": 59,
       "name": "James Cassidy"
     },
     {
-      "consistency_stdev": 24.26,
+      "consistency_stdev": 18.81,
       "manager_id": "4279888",
-      "mean_points": 61.94,
+      "mean_points": 66.35,
       "name": "Oliver Dewdney"
     },
     {
-      "consistency_stdev": 24.32,
-      "manager_id": "3457548",
-      "mean_points": 49.76,
-      "name": "David Lewis"
-    },
-    {
-      "consistency_stdev": 25.08,
+      "consistency_stdev": 20.52,
       "manager_id": "1212049",
-      "mean_points": 59.35,
+      "mean_points": 63.94,
       "name": "James Holliss"
     },
     {
-      "consistency_stdev": 26.24,
+      "consistency_stdev": 20.9,
+      "manager_id": "3457548",
+      "mean_points": 52.76,
+      "name": "David Lewis"
+    },
+    {
+      "consistency_stdev": 21.28,
       "manager_id": "4177980",
-      "mean_points": 61.47,
+      "mean_points": 65.41,
       "name": "James Petrie"
     }
   ],
   "form": {
     "in_form": [
       {
-        "manager_id": "4177980",
-        "name": "James Petrie",
-        "value": 282
-      },
-      {
         "manager_id": "4279888",
         "name": "Oliver Dewdney",
-        "value": 278
+        "value": 353
       },
       {
-        "manager_id": "1004578",
-        "name": "Adam Beveridge",
-        "value": 267
+        "manager_id": "4177980",
+        "name": "James Petrie",
+        "value": 349
+      },
+      {
+        "manager_id": "1212049",
+        "name": "James Holliss",
+        "value": 322
       }
     ],
     "in_freefall": [
       {
         "manager_id": "817501",
         "name": "Andrew David",
-        "value": 221
-      },
-      {
-        "manager_id": "822375",
-        "name": "Robbie Paton",
-        "value": 229
+        "value": 270
       },
       {
         "manager_id": "8011609",
         "name": "Tom Phillips",
-        "value": 230
+        "value": 283
+      },
+      {
+        "manager_id": "822375",
+        "name": "Robbie Paton",
+        "value": 285
       }
     ],
     "rotation_losers": [
       {
         "manager_id": "817501",
         "name": "Andrew David",
-        "value": 75
+        "value": 86
       },
       {
         "manager_id": "1004578",
         "name": "Adam Beveridge",
-        "value": 71
+        "value": 83
       },
       {
-        "manager_id": "1212049",
-        "name": "James Holliss",
-        "value": 59
+        "manager_id": "6975918",
+        "name": "James Cassidy",
+        "value": 64
       }
     ],
     "sound_spenders": [
@@ -1353,8 +1353,8 @@
         "value": 0
       },
       {
-        "manager_id": "8011609",
-        "name": "Tom Phillips",
+        "manager_id": "822375",
+        "name": "Robbie Paton",
         "value": 0
       }
     ],
@@ -1377,19 +1377,19 @@
     ],
     "tactical_masters": [
       {
-        "manager_id": "4177980",
-        "name": "James Petrie",
-        "value": 31
-      },
-      {
-        "manager_id": "3457548",
-        "name": "David Lewis",
-        "value": 32
-      },
-      {
         "manager_id": "4279888",
         "name": "Oliver Dewdney",
         "value": 39
+      },
+      {
+        "manager_id": "822375",
+        "name": "Robbie Paton",
+        "value": 39
+      },
+      {
+        "manager_id": "4177980",
+        "name": "James Petrie",
+        "value": 42
       }
     ],
     "window_gws": [
@@ -1466,10 +1466,10 @@
         "points_in": 8
       },
       {
-        "gw": 3,
-        "manager_id": "8011609",
-        "name": "Tom Phillips",
-        "player_in_name": "Van Hecke",
+        "gw": 5,
+        "manager_id": "822375",
+        "name": "Robbie Paton",
+        "player_in_name": "Isak",
         "points_in": 8
       }
     ],
@@ -2014,11 +2014,11 @@
       },
       {
         "gw": 16,
-        "position": 5
+        "position": 6
       },
       {
         "gw": 17,
-        "position": 5
+        "position": 6
       }
     ],
     "817501": [
@@ -2154,11 +2154,11 @@
       },
       {
         "gw": 16,
-        "position": 6
+        "position": 5
       },
       {
         "gw": 17,
-        "position": 6
+        "position": 5
       }
     ]
   },
@@ -3050,7 +3050,7 @@
       },
       {
         "gw": 17,
-        "points_on_bench": 0
+        "points_on_bench": 12
       }
     ],
     "1212049": [
@@ -3190,7 +3190,7 @@
       },
       {
         "gw": 17,
-        "points_on_bench": 0
+        "points_on_bench": 18
       }
     ],
     "4177980": [
@@ -3260,7 +3260,7 @@
       },
       {
         "gw": 17,
-        "points_on_bench": 0
+        "points_on_bench": 11
       }
     ],
     "4279888": [
@@ -3400,7 +3400,7 @@
       },
       {
         "gw": 17,
-        "points_on_bench": 0
+        "points_on_bench": 18
       }
     ],
     "8011609": [
@@ -3470,7 +3470,7 @@
       },
       {
         "gw": 17,
-        "points_on_bench": 0
+        "points_on_bench": 5
       }
     ],
     "817501": [
@@ -3540,7 +3540,7 @@
       },
       {
         "gw": 17,
-        "points_on_bench": 0
+        "points_on_bench": 11
       }
     ],
     "822375": [
@@ -3926,15 +3926,15 @@
       },
       {
         "hit_points": 0,
-        "manager_id": "8011609",
-        "name": "Tom Phillips",
-        "transfer_count": 20
-      },
-      {
-        "hit_points": 0,
         "manager_id": "822375",
         "name": "Robbie Paton",
         "transfer_count": 23
+      },
+      {
+        "hit_points": 0,
+        "manager_id": "8011609",
+        "name": "Tom Phillips",
+        "transfer_count": 20
       },
       {
         "hit_points": 0,
@@ -4049,19 +4049,6 @@
         "time": "2026-11-27T18:20:51.661883Z"
       },
       {
-        "gw": 9,
-        "manager_id": "8011609",
-        "name": "Tom Phillips",
-        "net_points": -9,
-        "player_in": 250,
-        "player_in_name": "Leno",
-        "player_out": 109,
-        "player_out_name": "Verbruggen",
-        "points_in": 2,
-        "points_out": 11,
-        "time": "2026-10-31T10:41:47.374633Z"
-      },
-      {
         "gw": 3,
         "manager_id": "822375",
         "name": "Robbie Paton",
@@ -4073,6 +4060,19 @@
         "points_in": 1,
         "points_out": 10,
         "time": "2026-08-29T18:30:11.639679Z"
+      },
+      {
+        "gw": 9,
+        "manager_id": "8011609",
+        "name": "Tom Phillips",
+        "net_points": -9,
+        "player_in": 250,
+        "player_in_name": "Leno",
+        "player_out": 109,
+        "player_out_name": "Verbruggen",
+        "points_in": 2,
+        "points_out": 11,
+        "time": "2026-10-31T10:41:47.374633Z"
       }
     ]
   },
@@ -4145,7 +4145,7 @@
         },
         {
           "gw": 17,
-          "vs_average": 0
+          "vs_average": 5
         }
       ],
       "1212049": [
@@ -4215,7 +4215,7 @@
         },
         {
           "gw": 17,
-          "vs_average": 0
+          "vs_average": 36
         }
       ],
       "3457548": [
@@ -4285,7 +4285,7 @@
         },
         {
           "gw": 17,
-          "vs_average": 0
+          "vs_average": 9
         }
       ],
       "4177980": [
@@ -4355,7 +4355,7 @@
         },
         {
           "gw": 17,
-          "vs_average": 0
+          "vs_average": 25
         }
       ],
       "4279888": [
@@ -4425,7 +4425,7 @@
         },
         {
           "gw": 17,
-          "vs_average": 0
+          "vs_average": 33
         }
       ],
       "6975918": [
@@ -4495,7 +4495,7 @@
         },
         {
           "gw": 17,
-          "vs_average": 0
+          "vs_average": 22
         }
       ],
       "8011609": [
@@ -4565,7 +4565,7 @@
         },
         {
           "gw": 17,
-          "vs_average": 0
+          "vs_average": 11
         }
       ],
       "817501": [
@@ -4635,7 +4635,7 @@
         },
         {
           "gw": 17,
-          "vs_average": 0
+          "vs_average": 7
         }
       ],
       "822375": [
@@ -4705,7 +4705,7 @@
         },
         {
           "gw": 17,
-          "vs_average": 0
+          "vs_average": 14
         }
       ]
     },
@@ -4714,7 +4714,7 @@
         "best_vs_average": 43,
         "manager_id": "4279888",
         "name": "Oliver Dewdney",
-        "weeks_beat_average": 12,
+        "weeks_beat_average": 13,
         "weeks_lost_to_average": 3,
         "worst_vs_average": -11
       },
@@ -4722,7 +4722,7 @@
         "best_vs_average": 39,
         "manager_id": "4177980",
         "name": "James Petrie",
-        "weeks_beat_average": 12,
+        "weeks_beat_average": 13,
         "weeks_lost_to_average": 3,
         "worst_vs_average": -12
       },
@@ -4730,7 +4730,7 @@
         "best_vs_average": 36,
         "manager_id": "1212049",
         "name": "James Holliss",
-        "weeks_beat_average": 13,
+        "weeks_beat_average": 14,
         "weeks_lost_to_average": 3,
         "worst_vs_average": -10
       },
@@ -4738,7 +4738,7 @@
         "best_vs_average": 26,
         "manager_id": "1004578",
         "name": "Adam Beveridge",
-        "weeks_beat_average": 16,
+        "weeks_beat_average": 17,
         "weeks_lost_to_average": 0,
         "worst_vs_average": 0
       },
@@ -4746,31 +4746,31 @@
         "best_vs_average": 28,
         "manager_id": "6975918",
         "name": "James Cassidy",
-        "weeks_beat_average": 9,
+        "weeks_beat_average": 10,
         "weeks_lost_to_average": 7,
         "worst_vs_average": -13
-      },
-      {
-        "best_vs_average": 20,
-        "manager_id": "8011609",
-        "name": "Tom Phillips",
-        "weeks_beat_average": 11,
-        "weeks_lost_to_average": 4,
-        "worst_vs_average": -12
       },
       {
         "best_vs_average": 27,
         "manager_id": "822375",
         "name": "Robbie Paton",
-        "weeks_beat_average": 11,
+        "weeks_beat_average": 12,
         "weeks_lost_to_average": 4,
         "worst_vs_average": -17
+      },
+      {
+        "best_vs_average": 20,
+        "manager_id": "8011609",
+        "name": "Tom Phillips",
+        "weeks_beat_average": 12,
+        "weeks_lost_to_average": 4,
+        "worst_vs_average": -12
       },
       {
         "best_vs_average": 22,
         "manager_id": "817501",
         "name": "Andrew David",
-        "weeks_beat_average": 10,
+        "weeks_beat_average": 11,
         "weeks_lost_to_average": 5,
         "worst_vs_average": -12
       },
@@ -4778,7 +4778,7 @@
         "best_vs_average": 34,
         "manager_id": "3457548",
         "name": "David Lewis",
-        "weeks_beat_average": 6,
+        "weeks_beat_average": 7,
         "weeks_lost_to_average": 9,
         "worst_vs_average": -26
       }
@@ -4816,16 +4816,16 @@
       "weeks_on_podium": 0
     },
     {
-      "manager_id": "8011609",
-      "name": "Tom Phillips",
-      "weeks_at_top": 0,
-      "weeks_on_podium": 1
-    },
-    {
       "manager_id": "822375",
       "name": "Robbie Paton",
       "weeks_at_top": 0,
       "weeks_on_podium": 0
+    },
+    {
+      "manager_id": "8011609",
+      "name": "Tom Phillips",
+      "weeks_at_top": 0,
+      "weeks_on_podium": 1
     },
     {
       "manager_id": "817501",
