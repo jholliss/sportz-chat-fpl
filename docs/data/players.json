@@ -729,7 +729,7 @@
     "web_name": "Cook"
   },
   {
-    "ep_next": "0.3",
+    "ep_next": "0.0",
     "form": "0.3",
     "id": 72,
     "now_cost": 47,
@@ -3042,7 +3042,7 @@
     "web_name": "Ajayi"
   },
   {
-    "ep_next": "0.0",
+    "ep_next": "1.3",
     "form": "1.7",
     "id": 280,
     "now_cost": 40,
@@ -5319,7 +5319,7 @@
     "web_name": "Morato"
   },
   {
-    "ep_next": "1.3",
+    "ep_next": "1.0",
     "form": "1.3",
     "id": 471,
     "now_cost": 54,
@@ -5418,7 +5418,7 @@
     "web_name": "Hudson-Odoi"
   },
   {
-    "ep_next": "3.0",
+    "ep_next": "1.0",
     "form": "4.0",
     "id": 483,
     "now_cost": 54,

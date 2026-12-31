@@ -72,6 +72,14 @@
       "captain_points": 24,
       "picked_best_captain": 1
     },
+    "18": {
+      "best_element": 366,
+      "best_possible_points": 32,
+      "captain_delta": -28,
+      "captain_element": 411,
+      "captain_points": 4,
+      "picked_best_captain": 0
+    },
     "2": {
       "best_element": 426,
       "best_possible_points": 46,
@@ -209,6 +217,14 @@
       "captain_element": 411,
       "captain_points": 24,
       "picked_best_captain": 1
+    },
+    "18": {
+      "best_element": 40,
+      "best_possible_points": 32,
+      "captain_delta": -28,
+      "captain_element": 411,
+      "captain_points": 4,
+      "picked_best_captain": 0
     },
     "2": {
       "best_element": 426,
@@ -348,6 +364,14 @@
       "captain_points": 24,
       "picked_best_captain": 1
     },
+    "18": {
+      "best_element": 366,
+      "best_possible_points": 32,
+      "captain_delta": -28,
+      "captain_element": 411,
+      "captain_points": 4,
+      "picked_best_captain": 0
+    },
     "2": {
       "best_element": 426,
       "best_possible_points": 46,
@@ -485,6 +509,14 @@
       "captain_element": 411,
       "captain_points": 24,
       "picked_best_captain": 1
+    },
+    "18": {
+      "best_element": 453,
+      "best_possible_points": 30,
+      "captain_delta": -14,
+      "captain_element": 426,
+      "captain_points": 16,
+      "picked_best_captain": 0
     },
     "2": {
       "best_element": 426,
@@ -624,6 +656,14 @@
       "captain_points": 24,
       "picked_best_captain": 1
     },
+    "18": {
+      "best_element": 366,
+      "best_possible_points": 32,
+      "captain_delta": -28,
+      "captain_element": 411,
+      "captain_points": 4,
+      "picked_best_captain": 0
+    },
     "2": {
       "best_element": 411,
       "best_possible_points": 26,
@@ -762,6 +802,14 @@
       "captain_points": 24,
       "picked_best_captain": 1
     },
+    "18": {
+      "best_element": 40,
+      "best_possible_points": 48,
+      "captain_delta": -42,
+      "captain_element": 411,
+      "captain_points": 6,
+      "picked_best_captain": 0
+    },
     "2": {
       "best_element": 411,
       "best_possible_points": 26,
@@ -898,6 +946,14 @@
       "captain_delta": -14,
       "captain_element": 40,
       "captain_points": 10,
+      "picked_best_captain": 0
+    },
+    "18": {
+      "best_element": 40,
+      "best_possible_points": 32,
+      "captain_delta": -24,
+      "captain_element": 53,
+      "captain_points": 8,
       "picked_best_captain": 0
     },
     "2": {
@@ -1038,6 +1094,14 @@
       "captain_points": 4,
       "picked_best_captain": 0
     },
+    "18": {
+      "best_element": 366,
+      "best_possible_points": 32,
+      "captain_delta": -28,
+      "captain_element": 411,
+      "captain_points": 4,
+      "picked_best_captain": 0
+    },
     "2": {
       "best_element": 411,
       "best_possible_points": 26,
@@ -1175,6 +1239,14 @@
       "captain_element": 411,
       "captain_points": 24,
       "picked_best_captain": 1
+    },
+    "18": {
+      "best_element": 40,
+      "best_possible_points": 32,
+      "captain_delta": -22,
+      "captain_element": 165,
+      "captain_points": 10,
+      "picked_best_captain": 0
     },
     "2": {
       "best_element": 426,
