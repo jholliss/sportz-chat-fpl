@@ -590,10 +590,10 @@
     {
       "bank": 12,
       "gw": 18,
-      "overall_rank": 5546256,
+      "overall_rank": 5130543,
       "points": 77,
       "points_on_bench": 2,
-      "total_points": 923,
+      "total_points": 973,
       "transfer_cost": 0,
       "transfers": 0,
       "value": 1016
@@ -990,10 +990,10 @@
     {
       "bank": 44,
       "gw": 18,
-      "overall_rank": 169586,
+      "overall_rank": 144938,
       "points": 71,
       "points_on_bench": 7,
-      "total_points": 1126,
+      "total_points": 1185,
       "transfer_cost": 4,
       "transfers": 2,
       "value": 1056

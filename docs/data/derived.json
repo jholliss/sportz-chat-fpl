@@ -5,18 +5,18 @@
       "manager_id": "4279888",
       "name": "Oliver Dewdney",
       "points_on_bench": 203,
-      "rank_change": 1,
-      "real_rank": 2,
-      "total_plus_bench": 1329,
-      "total_points": 1126
+      "rank_change": 0,
+      "real_rank": 1,
+      "total_plus_bench": 1388,
+      "total_points": 1185
     },
     {
       "adjusted_rank": 2,
       "manager_id": "4177980",
       "name": "James Petrie",
       "points_on_bench": 152,
-      "rank_change": -1,
-      "real_rank": 1,
+      "rank_change": 0,
+      "real_rank": 2,
       "total_plus_bench": 1281,
       "total_points": 1129
     },
@@ -87,13 +87,13 @@
       "points_on_bench": 131,
       "rank_change": 0,
       "real_rank": 9,
-      "total_plus_bench": 1054,
-      "total_points": 923
+      "total_plus_bench": 1104,
+      "total_points": 973
     }
   ],
   "average_position": [
     {
-      "average_position": 1.5,
+      "average_position": 1.44,
       "manager_id": "4279888",
       "name": "Oliver Dewdney"
     },
@@ -103,7 +103,7 @@
       "name": "James Holliss"
     },
     {
-      "average_position": 3.61,
+      "average_position": 3.67,
       "manager_id": "4177980",
       "name": "James Petrie"
     },
@@ -1875,7 +1875,7 @@
       },
       {
         "gw": 18,
-        "position": 1
+        "position": 2
       }
     ],
     "4279888": [
@@ -1949,7 +1949,7 @@
       },
       {
         "gw": 18,
-        "position": 2
+        "position": 1
       }
     ],
     "6975918": [
@@ -2664,7 +2664,7 @@
       },
       {
         "gw": 18,
-        "overall_rank": 5546256
+        "overall_rank": 5130543
       }
     ],
     "4177980": [
@@ -2812,7 +2812,7 @@
       },
       {
         "gw": 18,
-        "overall_rank": 169586
+        "overall_rank": 144938
       }
     ],
     "6975918": [
@@ -4990,7 +4990,7 @@
     {
       "manager_id": "4279888",
       "name": "Oliver Dewdney",
-      "weeks_at_top": 12,
+      "weeks_at_top": 13,
       "weeks_on_podium": 17
     },
     {
@@ -5002,7 +5002,7 @@
     {
       "manager_id": "4177980",
       "name": "James Petrie",
-      "weeks_at_top": 2,
+      "weeks_at_top": 1,
       "weeks_on_podium": 12
     },
     {

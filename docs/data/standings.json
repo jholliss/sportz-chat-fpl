@@ -8,20 +8,20 @@
     "total": 1185
   },
   {
-    "event_total": 89,
+    "event_total": 86,
     "manager_id": "1212049",
     "name": "James Holliss",
     "rank": 2,
     "team_name": "Hamann Overboard",
-    "total": 1178
+    "total": 1175
   },
   {
-    "event_total": 59,
+    "event_total": 55,
     "manager_id": "4177980",
     "name": "James Petrie",
     "rank": 3,
     "team_name": "Restart The Rutter",
-    "total": 1171
+    "total": 1167
   },
   {
     "event_total": 112,
@@ -32,20 +32,20 @@
     "total": 1164
   },
   {
-    "event_total": 72,
+    "event_total": 71,
     "manager_id": "8011609",
     "name": "Tom Phillips",
     "rank": 5,
     "team_name": "ThunderStruijk",
-    "total": 1086
+    "total": 1085
   },
   {
-    "event_total": 79,
+    "event_total": 78,
     "manager_id": "6975918",
     "name": "James Cassidy",
     "rank": 6,
     "team_name": "Jacquet Potato",
-    "total": 1083
+    "total": 1082
   },
   {
     "event_total": 62,
@@ -56,19 +56,19 @@
     "total": 1072
   },
   {
-    "event_total": 61,
+    "event_total": 60,
     "manager_id": "822375",
     "name": "Robbie Paton",
     "rank": 8,
     "team_name": "Careless Wissa",
-    "total": 1068
+    "total": 1067
   },
   {
-    "event_total": 77,
+    "event_total": 76,
     "manager_id": "3457548",
     "name": "David Lewis",
     "rank": 9,
     "team_name": "All Hail Keylord",
-    "total": 973
+    "total": 972
   }
 ]
